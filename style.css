@@ -1043,7 +1043,7 @@ main > .about-card:last-child {
 .profile-portrait::after {
   position: absolute;
   inset: 0;
-  background: url("profile-local/portrait.jpg") 55% 36% / cover no-repeat;
+  background: url("portrait.jpg") 55% 36% / cover no-repeat;
   filter: brightness(1.18);
   content: "";
 }
