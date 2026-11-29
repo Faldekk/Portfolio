@@ -1,17 +1,17 @@
 # StronaCV
 
-Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, listę technologii i własną podstronę. Na podstronach opisuję, co zrobiłem i do czego użyłem poszczególnych narzędzi. Tam, gdzie są dostępne, dodałem też linki do kodu i wyników testów.
+Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, status i własną podstronę. Na podstronach opisuję, jak działa projekt, do czego służą użyte technologie i którędy przepływają dane. Tam, gdzie są dostępne, dodałem linki do kodu i wyników testów.
 
-**[Zobacz moje portfolio na Renderze](https://stronacv-faldekk.onrender.com/)**
+**[Zobacz moje portfolio na GitHub Pages](https://faldekk.github.io/Portfolio/)**
 
 ## Jak działa?
 
-Projekty można wyszukiwać po nazwie lub opisie i filtrować po technologii. Całość napisałem w HTML, CSS i zwykłym JavaScripcie. Wyszukiwanie działa w przeglądarce.
+Projekty można wyszukać po nazwie lub opisie. Kliknięcie technologii na stronie głównej albo na podstronie projektu pokazuje projekty, które jej używają. Wyszukiwarka i filtry działają w przeglądarce.
 
 ## Jak uruchomić lokalnie?
 
-Otwórz `index.html` w przeglądarce. Nie trzeba instalować dodatkowych pakietów. Opisy projektów są w katalogu `projekty/`, a filtrowanie jest w `project-filters.js`.
+Otwórz `index.html` w przeglądarce. Strona jest napisana w HTML, CSS i JavaScripcie i nie wymaga instalacji pakietów. Podstrony są w katalogu `projekty/`, a wyszukiwanie i filtrowanie w `project-filters.js`.
 
-## Wdrożenie
+## Publikacja
 
-Strona działa jako Static Site na Renderze z gałęzi `main`. Katalog publikacji to `.`, a komenda budowania to `true`, bo pliki są już gotowe do publikacji.
+GitHub Pages publikuje pliki z katalogu głównego gałęzi `main`.
