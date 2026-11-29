@@ -1,4 +1,4 @@
-# StronaCV
+# Portfolio website
 
 Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, status i własną podstronę. Na podstronach opisuję, jak działa projekt, do czego służą użyte technologie i którędy przepływają dane. Tam, gdzie są dostępne, dodałem linki do kodu i wyników testów.
 
