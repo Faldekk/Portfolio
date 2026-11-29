@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio" />
     <title>Portfolio programistyczne</title>
-    <link rel="stylesheet" href="style.css?v=5" />
+    <link rel="stylesheet" href="style.css?v=6" />
     <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
   </head>
   <body id="gora">
@@ -20,6 +20,7 @@
           />Portfolio</a
         >
         <div class="navlinks">
+          <a href="o-mnie.html">O mnie</a>
           <a href="#projekty">Projekty</a><a href="#technologie">Technologie</a>
           <a href="https://github.com/Faldekk">GitHub</a>
         </div>
@@ -94,13 +95,7 @@
             <button type="button" data-technology="C++20" aria-pressed="false">
               C++20
             </button>
-            <button
-              type="button"
-              data-technology="TypeScript"
-              aria-pressed="false"
-            >
-              TypeScript
-            </button>
+
             <button type="button" data-technology="C#" aria-pressed="false">
               C#
             </button>
@@ -109,17 +104,19 @@
         <p class="results" role="status" hidden></p>
         <div class="project-list">
           <article>
-            <a
-              class="project-row"
-              href="projekty/ai-chatbot.html"
-              aria-label="AI Chatbot"
-              aria-describedby="status-ai-chatbot"
-            >
+            <div class="project-row">
               <div class="visual chat" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>AI Chatbot</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/ai-chatbot.html"
+                    aria-describedby="status-ai-chatbot"
+                    >AI Chatbot</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--prototype"
                   id="status-ai-chatbot"
@@ -131,25 +128,42 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>PyTorch</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="PyTorch"
+                      href="index.html?technology=PyTorch#projekty"
+                      >PyTorch</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/dashpol.html"
-              aria-label="DashPol"
-              aria-describedby="status-dashpol"
-            >
+            <div class="project-row">
               <div class="visual dash" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>DashPol</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/dashpol.html"
+                    aria-describedby="status-dashpol"
+                    >DashPol</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-dashpol"
@@ -162,21 +176,38 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>JavaScript</span
-                  ><span>Eurostat</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="JavaScript"
+                      href="index.html?technology=JavaScript#projekty"
+                      >JavaScript</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Eurostat"
+                      href="index.html?technology=Eurostat#projekty"
+                      >Eurostat</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article id="exchange-lab">
-            <a
-              class="project-row"
-              href="projekty/exchange-lab.html"
-              aria-label="Exchange Lab"
-              aria-describedby="status-exchange-lab"
-            >
+            <div class="project-row">
               <div class="visual market" aria-hidden="true">
                 <div class="bars">
                   <i style="--w: 88%"></i><i style="--w: 65%"></i
@@ -185,7 +216,14 @@
                 </div>
               </div>
               <div class="project-copy">
-                <h3>Exchange Lab</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/exchange-lab.html"
+                    aria-describedby="status-exchange-lab"
+                    >Exchange Lab</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-exchange-lab"
@@ -198,26 +236,50 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>C++20</span><span>Vite</span
-                  ><span>Binance Spot</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="C++20"
+                      href="index.html?technology=C%2B%2B20#projekty"
+                      >C++20</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Vite"
+                      href="index.html?technology=Vite#projekty"
+                      >Vite</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Binance Spot"
+                      href="index.html?technology=Binance%20Spot#projekty"
+                      >Binance Spot</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/lol-player-viewer.html"
-              aria-label="LoL Player Viewer"
-              aria-describedby="status-lol-player-viewer"
-            >
+            <div class="project-row">
               <div class="visual game" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>LoL Player Viewer</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/lol-player-viewer.html"
+                    aria-describedby="status-lol-player-viewer"
+                    >LoL Player Viewer</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-lol-player-viewer"
@@ -230,26 +292,50 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>JavaScript</span
-                  ><span>Riot Games API</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="JavaScript"
+                      href="index.html?technology=JavaScript#projekty"
+                      >JavaScript</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Riot Games API"
+                      href="index.html?technology=Riot%20Games%20API#projekty"
+                      >Riot Games API</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/medcompare.html"
-              aria-label="MedCompare"
-              aria-describedby="status-medcompare"
-            >
+            <div class="project-row">
               <div class="visual paper" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>MedCompare</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/medcompare.html"
+                    aria-describedby="status-medcompare"
+                    >MedCompare</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--prototype"
                   id="status-medcompare"
@@ -261,26 +347,58 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>C#</span><span>WPF</span><span>SQLite</span
-                  ><span>Ollama</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="C#"
+                      href="index.html?technology=C%23#projekty"
+                      >C#</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="WPF"
+                      href="index.html?technology=WPF#projekty"
+                      >WPF</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="SQLite"
+                      href="index.html?technology=SQLite#projekty"
+                      >SQLite</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Ollama"
+                      href="index.html?technology=Ollama#projekty"
+                      >Ollama</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/pdf-ocr-xlsx.html"
-              aria-label="PDF → OCR → XLSX"
-              aria-describedby="status-pdf-ocr-xlsx"
-            >
+            <div class="project-row">
               <div class="visual paper" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>PDF → OCR → XLSX</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/pdf-ocr-xlsx.html"
+                    aria-describedby="status-pdf-ocr-xlsx"
+                    >PDF → OCR → XLSX</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-pdf-ocr-xlsx"
@@ -293,26 +411,58 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>Docling</span><span>OpenCV</span
-                  ><span>openpyxl</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Docling"
+                      href="index.html?technology=Docling#projekty"
+                      >Docling</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="OpenCV"
+                      href="index.html?technology=OpenCV#projekty"
+                      >OpenCV</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="openpyxl"
+                      href="index.html?technology=openpyxl#projekty"
+                      >openpyxl</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/prognozowanie-grypy.html"
-              aria-label="Regionalny model epidemiologiczny"
-              aria-describedby="status-prognozowanie-grypy"
-            >
+            <div class="project-row">
               <div class="visual dash" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>Regionalny model epidemiologiczny</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/prognozowanie-grypy.html"
+                    aria-describedby="status-prognozowanie-grypy"
+                    >Regionalny model epidemiologiczny</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-prognozowanie-grypy"
@@ -325,25 +475,42 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>scikit-learn</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="scikit-learn"
+                      href="index.html?technology=scikit-learn#projekty"
+                      >scikit-learn</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article id="symulator-wywiadu">
-            <a
-              class="project-row"
-              href="projekty/symulator-wywiadu.html"
-              aria-label="Symulator wywiadu lekarskiego"
-              aria-describedby="status-symulator-wywiadu"
-            >
+            <div class="project-row">
               <div class="visual chat" aria-hidden="true">
                 <div class="bubbles"><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>Symulator wywiadu lekarskiego</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/symulator-wywiadu.html"
+                    aria-describedby="status-symulator-wywiadu"
+                    >Symulator wywiadu lekarskiego</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--in-progress"
                   id="status-symulator-wywiadu"
@@ -355,26 +522,50 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>FastAPI</span
-                  ><span>Ollama</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Python"
+                      href="index.html?technology=Python#projekty"
+                      >Python</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="FastAPI"
+                      href="index.html?technology=FastAPI#projekty"
+                      >FastAPI</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="Ollama"
+                      href="index.html?technology=Ollama#projekty"
+                      >Ollama</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
 
           <article>
-            <a
-              class="project-row"
-              href="projekty/vaccindate.html"
-              aria-label="Vaccindate"
-              aria-describedby="status-vaccindate"
-            >
+            <div class="project-row">
               <div class="visual paper" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
-                <h3>Vaccindate</h3>
+                <h3>
+                  <a
+                    class="project-title"
+                    href="projekty/vaccindate.html"
+                    aria-describedby="status-vaccindate"
+                    >Vaccindate</a
+                  >
+                </h3>
                 <span
                   class="project-status project-status--ready"
                   id="status-vaccindate"
@@ -387,11 +578,34 @@
                 </p>
               </div>
               <div class="project-stack">
-                <span class="tags"
-                  ><span>C#</span><span>WPF</span><span>JSON</span></span
-                >
+                <ul class="tags project-stack-tags">
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="C#"
+                      href="index.html?technology=C%23#projekty"
+                      >C#</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="WPF"
+                      href="index.html?technology=WPF#projekty"
+                      >WPF</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="technology-link"
+                      data-technology="JSON"
+                      href="index.html?technology=JSON#projekty"
+                      >JSON</a
+                    >
+                  </li>
+                </ul>
               </div>
-            </a>
+            </div>
           </article>
         </div>
       </section>
@@ -399,19 +613,156 @@
         <h2>Technologie</h2>
         <p>Wybrane języki, biblioteki i narzędzia użyte w projektach.</p>
         <ul class="tags">
-          <li>C++20</li>
-          <li>Python</li>
-          <li>TypeScript</li>
-          <li>FastAPI</li>
-          <li>Ollama</li>
-          <li>C#</li>
-          <li>PyTorch</li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Binance Spot"
+              href="index.html?technology=Binance%20Spot#projekty"
+              >Binance Spot</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="C#"
+              href="index.html?technology=C%23#projekty"
+              >C#</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="C++20"
+              href="index.html?technology=C%2B%2B20#projekty"
+              >C++20</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Docling"
+              href="index.html?technology=Docling#projekty"
+              >Docling</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Eurostat"
+              href="index.html?technology=Eurostat#projekty"
+              >Eurostat</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="FastAPI"
+              href="index.html?technology=FastAPI#projekty"
+              >FastAPI</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="JavaScript"
+              href="index.html?technology=JavaScript#projekty"
+              >JavaScript</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="JSON"
+              href="index.html?technology=JSON#projekty"
+              >JSON</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Ollama"
+              href="index.html?technology=Ollama#projekty"
+              >Ollama</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="OpenCV"
+              href="index.html?technology=OpenCV#projekty"
+              >OpenCV</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="openpyxl"
+              href="index.html?technology=openpyxl#projekty"
+              >openpyxl</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Python"
+              href="index.html?technology=Python#projekty"
+              >Python</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="PyTorch"
+              href="index.html?technology=PyTorch#projekty"
+              >PyTorch</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Riot Games API"
+              href="index.html?technology=Riot%20Games%20API#projekty"
+              >Riot Games API</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="scikit-learn"
+              href="index.html?technology=scikit-learn#projekty"
+              >scikit-learn</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="SQLite"
+              href="index.html?technology=SQLite#projekty"
+              >SQLite</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="Vite"
+              href="index.html?technology=Vite#projekty"
+              >Vite</a
+            >
+          </li>
+          <li>
+            <a
+              class="technology-link"
+              data-technology="WPF"
+              href="index.html?technology=WPF#projekty"
+              >WPF</a
+            >
+          </li>
         </ul>
       </section>
     </main>
     <footer>
       <div class="wrap"><a href="#gora">Wróć na górę</a></div>
     </footer>
-    <script src="project-filters.js"></script>
+    <script src="project-filters.js?v=2"></script>
   </body>
 </html>

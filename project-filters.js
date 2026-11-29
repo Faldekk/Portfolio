@@ -18,7 +18,7 @@ const projects = Array.from(
     card,
     searchText: normalize(card.innerText),
     technologies: Array.from(
-      card.querySelectorAll(".project-stack .tags > span"),
+      card.querySelectorAll(".project-stack .technology-link"),
       (item) => item.textContent.trim(),
     ),
   }),
@@ -80,6 +80,26 @@ for (const button of quickFilters) {
   button.addEventListener("click", () => {
     technologySelect.value = button.dataset.technology;
     updateProjects();
+  });
+}
+
+const requestedTechnology = new URLSearchParams(window.location.search).get(
+  "technology",
+);
+if (technologies.includes(requestedTechnology)) {
+  technologySelect.value = requestedTechnology;
+}
+
+for (const link of document.querySelectorAll(".technology-link")) {
+  link.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+      return;
+    event.preventDefault();
+    queryInput.value = "";
+    technologySelect.value = link.dataset.technology;
+    updateProjects();
+    technologySelect.focus({ preventScroll: true });
+    document.querySelector("#projekty").scrollIntoView();
   });
 }
 
