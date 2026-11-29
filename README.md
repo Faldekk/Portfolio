@@ -1,19 +1,17 @@
 # StronaCV
 
-Portfolio projektów programistycznych. Strona główna zawiera wyszukiwarkę i filtr technologii. Podstrony opisują działanie aplikacji, użyty stos oraz udostępniają linki do kodu i testów, gdzie są dostępne.
+Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, listę technologii i własną podstronę. Na podstronach opisuję, co zrobiłem i do czego użyłem poszczególnych narzędzi. Tam, gdzie są dostępne, dodałem też linki do kodu i wyników testów.
 
-## Uruchomienie lokalne
+**[Zobacz moje portfolio na Renderze](https://stronacv-faldekk.onrender.com/)**
 
-Otwórz `index.html` w przeglądarce. Strona korzysta z HTML, CSS i JavaScriptu. Nie wymaga instalowania zależności ani uruchamiania backendu.
+## Jak działa?
 
-## Struktura
+Projekty można wyszukiwać po nazwie lub opisie i filtrować po technologii. Całość napisałem w HTML, CSS i zwykłym JavaScripcie. Wyszukiwanie działa w przeglądarce.
 
-- `index.html` — lista projektów i formularz filtrów.
-- `project-filters.js` — wyszukiwanie i filtrowanie w przeglądarce.
-- `style.css` — wspólny arkusz stylów.
-- `projekty/` — podstrony projektów.
-- `computer-icon.png` — ikona strony.
+## Jak uruchomić lokalnie?
 
-## Wdrożenie na Render
+Otwórz `index.html` w przeglądarce. Nie trzeba instalować dodatkowych pakietów. Opisy projektów są w katalogu `projekty/`, a filtrowanie jest w `project-filters.js`.
 
-Utwórz usługę typu **Static Site** dla repozytorium `Faldekk/Portfolio`, wybierz gałąź `main` i ustaw **Publish Directory** na `.`. Pole **Build Command** zostaw puste. Jeśli panel wymaga wartości, wpisz `true`. Wdrożenie nie wymaga zmiennych środowiskowych.
+## Wdrożenie
+
+Strona działa jako Static Site na Renderze z gałęzi `main`. Katalog publikacji to `.`, a komenda budowania to `true`, bo pliki są już gotowe do publikacji.
