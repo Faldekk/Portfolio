@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Statyczne portfolio z podstronami projekt&#243;w i filtrowaniem według technologii."
+    />
+    <title>StronaCV | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>StronaCV</h1>
+          <p>
+            Statyczne portfolio z podstronami projekt&#243;w i filtrowaniem
+            według technologii.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Portfolio prezentuje projekty w formie klikalnej listy. Podstrony
+            zawierają opis działania, role technologii i odnośnik do
+            repozytorium, jeśli jego adres jest znany.
+          </p>
+          <p>
+            Wyszukiwanie działa po stronie przeglądarki, r&#243;wnież bez
+            polskich znak&#243;w. Można je łączyć z filtrem technologii, a
+            licznik pokazuje liczbę pasujących projekt&#243;w. Podstrony
+            korzystają ze wsp&#243;lnego arkusza CSS.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>HTML</dt>
+              <dd>
+                Opisuje strukturę kart, nawigację, formularz filtr&#243;w i
+                treść podstron.
+              </dd>
+            </div>
+            <div>
+              <dt>CSS</dt>
+              <dd>
+                Odpowiada za wygląd, wsp&#243;lny styl i układ dopasowany do
+                szerokości ekranu.
+              </dd>
+            </div>
+            <div>
+              <dt>JavaScript</dt>
+              <dd>
+                Łączy wyszukiwanie z filtrem technologii i aktualizuje
+                widoczność kart oraz licznik wynik&#243;w.
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

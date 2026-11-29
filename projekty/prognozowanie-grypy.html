@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Prognozy tygodniowej zgłoszonej zachorowalności na grypę, COVID-19 i RSV dla 16 wojew&#243;dztw."
+    />
+    <title>Regionalny model epidemiologiczny | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>Regionalny model epidemiologiczny</h1>
+          <p>
+            Prognozy tygodniowej zgłoszonej zachorowalności na grypę, COVID-19 i
+            RSV dla 16 wojew&#243;dztw.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Model prognozuje liczbę zgłoszonych zachorowań na 100 tys.
+            mieszkańc&#243;w na okres od jednego do ośmiu tygodni. Program można
+            uruchomić dla wszystkich wojew&#243;dztw albo wybranego regionu.
+            Wyniki zapisuje w raportach CSV.
+          </p>
+          <p>
+            Jeden model HistGradientBoostingRegressor wykorzystuje cechy z
+            historycznych obserwacji. Backtest por&#243;wnuje prognozy z
+            prostymi metodami odniesienia. W ocenie rozwojowej model miał niższy
+            średni błąd dla grypy i RSV, a dla COVID-19 lepiej wypadała ostatnia
+            obserwowana wartość.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Python i pandas</dt>
+              <dd>Przygotowują tygodniowe szeregi danych i cechy modelu.</dd>
+            </div>
+            <div>
+              <dt>scikit-learn</dt>
+              <dd>
+                HistGradientBoostingRegressor prognozuje zachorowalność dla
+                choroby, województwa i horyzontu.
+              </dd>
+            </div>
+            <div>
+              <dt>Backtest</dt>
+              <dd>
+                Porównuje wyniki dla kolejnych dat z prostymi metodami
+                odniesienia.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/flu_predict"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              GitHub Actions uruchamia 11 testów, w tym testy chronologii danych
+              i uruchamiania programu spoza katalogu projektu.
+            </p>
+            <a
+              href="https://github.com/Faldekk/flu_predict/actions/runs/46273242410"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

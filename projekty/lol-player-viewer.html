@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Aplikacja Windows do przeglądania rang i historii mecz&#243;w League of Legends."
+    />
+    <title>LoL Player Viewer | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>LoL Player Viewer</h1>
+          <p>
+            Aplikacja Windows do przeglądania rang i historii mecz&#243;w League
+            of Legends.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Po wyszukaniu gracza przez Riot ID aplikacja pokazuje poziom konta,
+            rangi i historię mecz&#243;w. Historię można filtrować po trybie,
+            wyniku i bohaterze oraz otworzyć statystyki wybranej gry.
+          </p>
+          <p>
+            Klient w Pythonie odpytuje Riot Games API o konto, rankingi i mecze.
+            Dane meczu są przetwarzane na widoki graczy i drużyn, a grafiki
+            pochodzą z Data Dragon. Do pobierania danych gracza potrzebny jest
+            klucz Riot API.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Python</dt>
+              <dd>
+                Obsługuje pobieranie i przygotowanie danych do wyświetlenia w
+                aplikacji desktopowej.
+              </dd>
+            </div>
+            <div>
+              <dt>HTML, CSS i JavaScript</dt>
+              <dd>
+                Tworzą widoki rang oraz tabelę i filtry historii mecz&#243;w.
+              </dd>
+            </div>
+            <div>
+              <dt>Riot Games API i Data Dragon</dt>
+              <dd>
+                API dostarcza dane o koncie, rangach i meczach. Data Dragon
+                dostarcza ikony profili, bohater&#243;w i przedmiot&#243;w.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/LoLPlayerViewer"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              Filtrowanie historii jest wydzielone z interfejsu. Testy
+              sprawdzają jednoczesne użycie filtrów trybu, wyniku i bohatera
+              oraz kolejność wyników.
+            </p>
+            <a
+              href="https://github.com/Faldekk/LoLPlayerViewer/actions/runs/46273192422"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

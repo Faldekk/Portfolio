@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio" />
+    <title>Portfolio programistyczne</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
+  </head>
+  <body id="gora">
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="#gora"
+          ><img
+            src="computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="#projekty">Projekty</a><a href="#technologie">Technologie</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap hero-layout">
+          <div>
+            <h1>Portfolio <span>projektowe</span></h1>
+            <p class="hero-intro">
+              Tworzę aplikacje webowe i desktopowe. W projektach łączę
+              integracje API, automatyzację pracy z danymi i modele uczenia
+              maszynowego.
+            </p>
+            <a class="button" href="#projekty">Zobacz wszystkie projekty</a>
+          </div>
+          <aside class="featured" aria-labelledby="featured-title">
+            <h2 id="featured-title">Na początek</h2>
+            <a href="projekty/exchange-lab.html"
+              ><strong>Exchange Lab</strong
+              ><small>Silnik kojarzenia zleceń w C++</small></a
+            >
+            <a href="projekty/symulator-wywiadu.html"
+              ><strong>Symulator wywiadu lekarskiego</strong
+              ><small>Rozmowa z wirtualnym pacjentem</small></a
+            >
+          </aside>
+        </div>
+      </section>
+      <section class="projects wrap" id="projekty">
+        <h2>Projekty</h2>
+        <form class="filters" role="search" hidden>
+          <label
+            >Szukaj projektu
+            <input
+              id="project-query"
+              type="search"
+              placeholder="np. OCR lub Python"
+          /></label>
+          <label
+            >Technologia
+            <select id="project-technology">
+              <option value="">Wszystkie technologie</option>
+            </select></label
+          >
+          <button type="reset">Wyczyść filtry</button>
+          <div
+            class="quick-filters"
+            role="group"
+            aria-label="Szybkie filtry technologii"
+          >
+            <button type="button" data-technology="" aria-pressed="true">
+              Wszystkie
+            </button>
+            <button type="button" data-technology="Python" aria-pressed="false">
+              Python
+            </button>
+            <button type="button" data-technology="C++20" aria-pressed="false">
+              C++20
+            </button>
+            <button
+              type="button"
+              data-technology="TypeScript"
+              aria-pressed="false"
+            >
+              TypeScript
+            </button>
+            <button type="button" data-technology="C#" aria-pressed="false">
+              C#
+            </button>
+          </div>
+        </form>
+        <p class="results" role="status" hidden></p>
+        <div class="project-list">
+          <article id="exchange-lab">
+            <a
+              class="project-row"
+              href="projekty/exchange-lab.html"
+              aria-label="Exchange Lab"
+            >
+              <div class="visual market" aria-hidden="true">
+                <div class="bars">
+                  <i style="--w: 88%"></i><i style="--w: 65%"></i
+                  ><i style="--w: 42%"></i><i style="--w: 53%"></i
+                  ><i style="--w: 77%"></i>
+                </div>
+              </div>
+              <div class="project-copy">
+                <h3>Exchange Lab</h3>
+                <p>
+                  Symulator handlu kryptowalutami i własny silnik kojarzenia
+                  zleceń w C++.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>C++20</span><span>Vite</span
+                  ><span>Binance Spot</span></span
+                >
+              </div>
+            </a>
+          </article>
+
+          <article id="symulator-wywiadu">
+            <a
+              class="project-row"
+              href="projekty/symulator-wywiadu.html"
+              aria-label="Symulator wywiadu lekarskiego"
+            >
+              <div class="visual chat" aria-hidden="true">
+                <div class="bubbles"><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>Symulator wywiadu lekarskiego</h3>
+                <p>
+                  Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem
+                  i lokalnym modelem językowym.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>FastAPI</span
+                  ><span>Ollama</span></span
+                >
+              </div>
+            </a>
+          </article>
+          <article>
+            <a
+              class="project-row"
+              href="projekty/dashpol.html"
+              aria-label="DashPol"
+            >
+              <div class="visual dash" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>DashPol</h3>
+                <p>
+                  Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty
+                  na publicznych źr&#243;dłach danych.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>JavaScript</span
+                  ><span>Eurostat</span></span
+                >
+              </div>
+            </a>
+          </article>
+          <article>
+            <a
+              class="project-row"
+              href="projekty/lol-player-viewer.html"
+              aria-label="LoL Player Viewer"
+            >
+              <div class="visual game" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>LoL Player Viewer</h3>
+                <p>
+                  Aplikacja Windows do przeglądania rang i historii mecz&#243;w
+                  League of Legends.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>JavaScript</span
+                  ><span>Riot Games API</span></span
+                >
+              </div>
+            </a>
+          </article>
+          <article>
+            <a
+              class="project-row"
+              href="projekty/pdf-ocr-xlsx.html"
+              aria-label="PDF → OCR → XLSX"
+            >
+              <div class="visual paper" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>PDF → OCR → XLSX</h3>
+                <p>
+                  Lokalna konwersja tabel z pojedynczych plik&#243;w PDF lub
+                  całych folder&#243;w do Excela.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>Docling</span><span>OpenCV</span
+                  ><span>openpyxl</span></span
+                >
+              </div>
+            </a>
+          </article>
+          <article>
+            <a
+              class="project-row"
+              href="projekty/prognozowanie-grypy.html"
+              aria-label="Regionalny model epidemiologiczny"
+            >
+              <div class="visual dash" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>Regionalny model epidemiologiczny</h3>
+                <p>
+                  Prognozy tygodniowej zgłoszonej zachorowalności na grypę,
+                  COVID-19 i RSV dla 16 wojew&#243;dztw.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>scikit-learn</span></span
+                >
+              </div>
+            </a>
+          </article>
+
+          <article>
+            <a
+              class="project-row"
+              href="projekty/vaccindate.html"
+              aria-label="Vaccindate"
+            >
+              <div class="visual paper" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>Vaccindate</h3>
+                <p>
+                  Aplikacja Windows wyliczająca planowane terminy z harmonogramu
+                  szczepień.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>C#</span><span>WPF</span><span>JSON</span></span
+                >
+              </div>
+            </a>
+          </article>
+          <article>
+            <a
+              class="project-row"
+              href="projekty/ai-chatbot.html"
+              aria-label="AI Chatbot"
+            >
+              <div class="visual chat" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>AI Chatbot</h3>
+                <p>
+                  Eksperyment z treningiem modelu znakowego w PyTorch i czatem
+                  korzystającym z zapisanych wag.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>PyTorch</span></span
+                >
+              </div>
+            </a>
+          </article>
+
+          <article>
+            <a
+              class="project-row"
+              href="projekty/stronacv.html"
+              aria-label="StronaCV"
+            >
+              <div class="visual shop" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>StronaCV</h3>
+                <p>
+                  Statyczne portfolio z podstronami projekt&#243;w i
+                  filtrowaniem według technologii.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"><span>HTML</span><span>CSS</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+      <section class="stack wrap" id="technologie">
+        <h2>Technologie</h2>
+        <p>Wybrane języki, biblioteki i narzędzia użyte w projektach.</p>
+        <ul class="tags">
+          <li>C++20</li>
+          <li>Python</li>
+          <li>TypeScript</li>
+          <li>FastAPI</li>
+          <li>Ollama</li>
+          <li>C#</li>
+          <li>PyTorch</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap"><a href="#gora">Wróć na górę</a></div>
+    </footer>
+    <script src="project-filters.js"></script>
+  </body>
+</html>

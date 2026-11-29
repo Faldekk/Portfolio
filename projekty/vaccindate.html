@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Aplikacja Windows wyliczająca planowane terminy z harmonogramu szczepień."
+    />
+    <title>Vaccindate | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>Vaccindate</h1>
+          <p>
+            Aplikacja Windows wyliczająca planowane terminy z harmonogramu
+            szczepień.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Po podaniu daty urodzenia aplikacja oblicza planowane daty pozycji
+            harmonogramu. Grupuje wyniki według tego, czy termin już minął, czy
+            przypada dziś lub w przyszłości.
+          </p>
+          <p>
+            Usługa w C# odczytuje harmonogram z JSON i porządkuje wyniki
+            chronologicznie. WPF i XAML odpowiadają za formularz i prezentację
+            wynik&#243;w.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>C# i .NET</dt>
+              <dd>
+                Kod odczytuje harmonogram, oblicza daty i porządkuje wyniki
+                chronologicznie.
+              </dd>
+            </div>
+            <div>
+              <dt>WPF i XAML</dt>
+              <dd>
+                Budują okna aplikacji, formularz daty i widoki wynik&#243;w.
+              </dd>
+            </div>
+            <div>
+              <dt>JSON</dt>
+              <dd>Przechowuje dane harmonogramu używanego w obliczeniach.</dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/VaccinDate"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              GitHub Actions sprawdza kompilację aplikacji WPF w konfiguracji
+              Release na Windowsie.
+            </p>
+            <a
+              href="https://github.com/Faldekk/VaccinDate/actions/runs/46273280644"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

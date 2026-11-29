@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Symulator handlu kryptowalutami i własny silnik kojarzenia zleceń w C++."
+    />
+    <title>Exchange Lab | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>Exchange Lab</h1>
+          <p>
+            Symulator handlu kryptowalutami i własny silnik kojarzenia zleceń w
+            C++.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            W Exchange Lab można składać wirtualne zlecenia na BTC, ETH i SOL
+            oraz śledzić wynik portfela. Interfejs pokazuje wykres i dane rynku
+            Binance Spot.
+          </p>
+          <p>
+            Projekt zawiera dwa modele rynku. Osobny silnik C++ utrzymuje księgę
+            zleceń i dopasowuje je według ceny oraz czasu. Symulator z danymi
+            Binance rozlicza wirtualne transakcje na podstawie aktualnej
+            głębokości rynku. Testy obejmują m.in. księgę zleceń, handel
+            symulowany i API.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>C++20</dt>
+              <dd>
+                Silnik utrzymuje księgę zleceń i dopasowuje zlecenia kupna do
+                zleceń sprzedaży.
+              </dd>
+            </div>
+            <div>
+              <dt>Vite</dt>
+              <dd>Uruchamia i buduje przeglądarkowy interfejs symulatora.</dd>
+            </div>
+            <div>
+              <dt>Binance Spot API</dt>
+              <dd>
+                Dostarcza publiczne dane rynkowe dla BTC, ETH i SOL. Zlecenia
+                użytkownika są realizowane w symulacji.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/Matching_engineCPP"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              GitHub Actions kompiluje silnik na Windowsie i uruchamia testy
+              księgi zleceń, odtwarzania zdarzeń i handlu symulowanego.
+            </p>
+            <a
+              href="https://github.com/Faldekk/Matching_engineCPP/actions/runs/46273211320"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

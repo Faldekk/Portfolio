@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Eksperyment z treningiem modelu znakowego w PyTorch i czatem korzystającym z zapisanych wag."
+    />
+    <title>AI Chatbot | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>AI Chatbot</h1>
+          <p>
+            Eksperyment z treningiem modelu znakowego w PyTorch i czatem
+            korzystającym z zapisanych wag.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Skrypt treningowy buduje słownik znak&#243;w z pliku tekstowego i
+            uczy model przewidywania kolejnego znaku. W trakcie treningu
+            raportuje stratę na zbiorach treningowym i walidacyjnym, a na końcu
+            generuje pr&#243;bkę tekstu.
+          </p>
+          <p>
+            Definicja modelu, trening i czat są w osobnych modułach. Trening
+            zapisuje słownik znaków i wagi. Czat wczytuje je z pliku i generuje
+            tekst na podstawie historii rozmowy. Zapis, odczyt wag i generowanie
+            sprawdzono na małym modelu.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Python</dt>
+              <dd>Skrypty przygotowują dane treningowe i obsługują rozmowę.</dd>
+            </div>
+            <div>
+              <dt>PyTorch</dt>
+              <dd>
+                Umożliwia zdefiniowanie i trenowanie sieci neuronowej na
+                sekwencjach znak&#243;w.
+              </dd>
+            </div>
+            <div>
+              <dt>CUDA</dt>
+              <dd>
+                Skrypt wybiera GPU przez CUDA, gdy jest dostępne. W pozostałych
+                przypadkach trening działa na CPU.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/Chatbot"
+            >Kod na GitHubie</a
+          >
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty na publicznych źr&#243;dłach danych."
+    />
+    <title>DashPol | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>DashPol</h1>
+          <p>
+            Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty na
+            publicznych źr&#243;dłach danych.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            DashPol zbiera wskaźniki gospodarcze, kursy walut oraz notowania
+            instrument&#243;w. W interfejsie można zmieniać zakres wykresu,
+            por&#243;wnywać aktywa i analizować przykładowy portfel.
+          </p>
+          <p>
+            Backend w Pythonie pobiera dane z kilku źr&#243;deł i udostępnia je
+            przez endpointy JSON. JavaScript wykorzystuje odpowiedzi do budowy
+            wykres&#243;w i tabel. Widoki portfela i por&#243;wnania pokazują
+            m.in. zmienność, maksymalne obsunięcie oraz korelację.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Python</dt>
+              <dd>Pobiera i przetwarza dane dostarczane do dashboardu.</dd>
+            </div>
+            <div>
+              <dt>HTML, CSS i JavaScript</dt>
+              <dd>
+                Tworzą interfejs do zmiany zakres&#243;w wykres&#243;w,
+                por&#243;wnywania aktyw&#243;w i przeglądania wskaźnik&#243;w.
+              </dd>
+            </div>
+            <div>
+              <dt>Eurostat</dt>
+              <dd>
+                Dostarcza między innymi dane o inflacji, PKB i por&#243;wnaniach
+                gospodarek europejskich.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/PolishDashboard"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              Test regresji sprawdza, czy awaria jednego źródła pozostawia na
+              dashboardzie pozostałe wskaźniki.
+            </p>
+            <a
+              href="https://github.com/Faldekk/PolishDashboard/actions/runs/46273172777"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

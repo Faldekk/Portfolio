@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lokalna konwersja tabel z pojedynczych plik&#243;w PDF lub całych folder&#243;w do Excela."
+    />
+    <title>PDF → OCR → XLSX | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>PDF → OCR → XLSX</h1>
+          <p>
+            Lokalna konwersja tabel z pojedynczych plik&#243;w PDF lub całych
+            folder&#243;w do Excela.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            PDFtoXLSX ma aplikację okienkową i interfejs terminalowy. Użytkownik
+            wybiera dokument lub folder, silnik OCR i języki rozpoznawania.
+            Każda wykryta tabela trafia do osobnego arkusza.
+          </p>
+          <p>
+            Docling pomaga odtworzyć strukturę tabeli, a tekst może odczytać
+            Tesseract, RapidOCR lub EasyOCR. Eksport zapisuje XLSX z arkuszem
+            kontroli oraz JSON z odczytaną treścią, pozycjami kom&#243;rek i
+            ostrzeżeniami. Osobna opcja obsługuje format stawek WIBID/WIBOR.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Python</dt>
+              <dd>
+                Łączy etapy przygotowania obrazu, rozpoznania tekstu i eksportu
+                danych.
+              </dd>
+            </div>
+            <div>
+              <dt>Docling i TableFormer</dt>
+              <dd>Rozpoznają układ dokumentu i strukturę tabel.</dd>
+            </div>
+            <div>
+              <dt>OpenCV</dt>
+              <dd>
+                Przetwarza obrazy skan&#243;w używane przez kolejne etapy
+                konwersji.
+              </dd>
+            </div>
+            <div>
+              <dt>Tesseract, RapidOCR lub EasyOCR</dt>
+              <dd>Odczytują tekst widoczny na obrazie.</dd>
+            </div>
+            <div>
+              <dt>openpyxl</dt>
+              <dd>Zapisuje dane w kom&#243;rkach pliku XLSX.</dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/PDFtoXLSX"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              GitHub Actions uruchamia 12 testów, w tym zapisu arkusza i
+              rekonstrukcji tabel.
+            </p>
+            <a
+              href="https://github.com/Faldekk/PDFtoXLSX/actions/runs/46273229032"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>

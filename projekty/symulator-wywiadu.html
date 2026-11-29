@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem i lokalnym modelem językowym."
+    />
+    <title>Symulator wywiadu lekarskiego | Portfolio</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>Symulator wywiadu lekarskiego</h1>
+          <p>
+            Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem i
+            lokalnym modelem językowym.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            Wybierasz jeden z 30 fikcyjnych przypadk&#243;w, zadajesz pytania
+            tekstem lub głosem i dobierasz badania. Na koniec por&#243;wnujesz
+            swoje ustalenia z kartą przypadku i rozpoznaniem referencyjnym.
+          </p>
+          <p>
+            FastAPI udostępnia scenariusze i obsługuje rozmowę. Bielik
+            uruchamiany w Ollamie generuje wypowiedzi pacjenta, a backend
+            korzysta z kart YAML przy zwracaniu informacji o przypadku.
+            faster-whisper przepisuje nagranie, a Piper odczytuje odpowiedź.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>HTML, CSS i JavaScript</dt>
+              <dd>
+                Obsługują czat, nagrywanie pytania i wyświetlanie ustaleń
+                wizyty.
+              </dd>
+            </div>
+            <div>
+              <dt>Python i FastAPI</dt>
+              <dd>
+                Backend udostępnia scenariusze i obsługuje zapytania z
+                interfejsu.
+              </dd>
+            </div>
+            <div>
+              <dt>Ollama i Bielik</dt>
+              <dd>
+                Ollama uruchamia lokalny model Bielik, kt&#243;ry generuje
+                wypowiedzi pacjenta.
+              </dd>
+            </div>
+            <div>
+              <dt>faster-whisper i Piper</dt>
+              <dd>
+                faster-whisper zamienia nagranie na tekst, a Piper odczytuje
+                odpowiedzi pacjenta.
+              </dd>
+            </div>
+            <div>
+              <dt>YAML</dt>
+              <dd>Przechowuje karty fikcyjnych przypadk&#243;w.</dd>
+            </div>
+          </dl>
+          <a
+            class="button"
+            href="https://github.com/Faldekk/Symulator-wywiadu-lekarskiego"
+            >Kod na GitHubie</a
+          >
+          <div class="project-checks">
+            <h3>Weryfikacja kodu</h3>
+            <p>
+              Testy z podstawioną odpowiedzią modelu sprawdzają obsługę rozmowy
+              oraz komunikat zwracany, gdy Ollama jest niedostępna.
+            </p>
+            <a
+              href="https://github.com/Faldekk/Symulator-wywiadu-lekarskiego/actions/runs/46273263614"
+              >Zobacz wynik na GitHubie</a
+            >
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>
