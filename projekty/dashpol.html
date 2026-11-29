@@ -8,7 +8,7 @@
       content="Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty na publicznych źr&#243;dłach danych."
     />
     <title>DashPol | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -61,27 +61,12 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>Python</dt>
-              <dd>Pobiera i przetwarza dane dostarczane do dashboardu.</dd>
-            </div>
-            <div>
-              <dt>HTML, CSS i JavaScript</dt>
-              <dd>
-                Tworzą interfejs do zmiany zakres&#243;w wykres&#243;w,
-                por&#243;wnywania aktyw&#243;w i przeglądania wskaźnik&#243;w.
-              </dd>
-            </div>
-            <div>
-              <dt>Eurostat</dt>
-              <dd>
-                Dostarcza między innymi dane o inflacji, PKB i por&#243;wnaniach
-                gospodarek europejskich.
-              </dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>Python</li>
+            <li>HTML, CSS i JavaScript</li>
+            <li>Eurostat</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/PolishDashboard"
             >Kod na GitHubie</a
           >
@@ -98,6 +83,58 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python</th>
+              <td>Pobiera i przetwarza dane dostarczane do dashboardu.</td>
+            </tr>
+            <tr>
+              <th scope="row">HTML, CSS i JavaScript</th>
+              <td>
+                Tworzą interfejs do zmiany zakres&#243;w wykres&#243;w,
+                por&#243;wnywania aktyw&#243;w i przeglądania wskaźnik&#243;w.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Eurostat</th>
+              <td>
+                Dostarcza między innymi dane o inflacji, PKB i por&#243;wnaniach
+                gospodarek europejskich.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Zewnętrzne API</strong
+            ><span>Dane gospodarcze i rynkowe</span>
+          </li>
+          <li>
+            <strong>Backend Python</strong
+            ><span>Ujednolicenie danych i obliczenia</span>
+          </li>
+          <li>
+            <strong>Endpointy JSON</strong
+            ><span>Wskaźniki, kursy i por&#243;wnania</span>
+          </li>
+          <li>
+            <strong>Dashboard</strong
+            ><span>Wykresy i tabele w przeglądarce</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

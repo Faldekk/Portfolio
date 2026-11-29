@@ -8,7 +8,7 @@
       content="Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem i lokalnym modelem językowym."
     />
     <title>Symulator wywiadu lekarskiego | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -64,41 +64,14 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>HTML, CSS i JavaScript</dt>
-              <dd>
-                Obsługują czat, nagrywanie pytania i wyświetlanie ustaleń
-                wizyty.
-              </dd>
-            </div>
-            <div>
-              <dt>Python i FastAPI</dt>
-              <dd>
-                Backend udostępnia scenariusze i obsługuje zapytania z
-                interfejsu.
-              </dd>
-            </div>
-            <div>
-              <dt>Ollama i Bielik</dt>
-              <dd>
-                Ollama uruchamia lokalny model Bielik, kt&#243;ry generuje
-                wypowiedzi pacjenta.
-              </dd>
-            </div>
-            <div>
-              <dt>faster-whisper i Piper</dt>
-              <dd>
-                faster-whisper zamienia nagranie na tekst, a Piper odczytuje
-                odpowiedzi pacjenta.
-              </dd>
-            </div>
-            <div>
-              <dt>YAML</dt>
-              <dd>Przechowuje karty fikcyjnych przypadk&#243;w.</dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>HTML, CSS i JavaScript</li>
+            <li>Python i FastAPI</li>
+            <li>Ollama i Bielik</li>
+            <li>faster-whisper i Piper</li>
+            <li>YAML</li>
+          </ul>
           <a
             class="button"
             href="https://github.com/Faldekk/Symulator-wywiadu-lekarskiego"
@@ -117,6 +90,72 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">HTML, CSS i JavaScript</th>
+              <td>
+                Obsługują czat, nagrywanie pytania i wyświetlanie ustaleń
+                wizyty.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Python i FastAPI</th>
+              <td>
+                Backend udostępnia scenariusze i obsługuje zapytania z
+                interfejsu.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Ollama i Bielik</th>
+              <td>
+                Ollama uruchamia lokalny model Bielik, kt&#243;ry generuje
+                wypowiedzi pacjenta.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">faster-whisper i Piper</th>
+              <td>
+                faster-whisper zamienia nagranie na tekst, a Piper odczytuje
+                odpowiedzi pacjenta.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">YAML</th>
+              <td>Przechowuje karty fikcyjnych przypadk&#243;w.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Interfejs rozmowy</strong
+            ><span>Pytanie tekstowe lub transkrypcja nagrania</span>
+          </li>
+          <li>
+            <strong>Backend FastAPI</strong
+            ><span>Historia rozmowy i karta przypadku YAML</span>
+          </li>
+          <li>
+            <strong>Bielik w Ollamie</strong
+            ><span>Odpowiedź wirtualnego pacjenta</span>
+          </li>
+          <li>
+            <strong>Interfejs rozmowy</strong
+            ><span>Tekst lub odczyt odpowiedzi przez Piper</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

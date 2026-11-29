@@ -8,7 +8,7 @@
       content="MedCompare to aplikacja Windows do wyszukiwania informacji o lekach, znanych interakcji i kodów ICD-11."
     />
     <title>MedCompare | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -64,45 +64,84 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>C# i .NET 8</dt>
-              <dd>
-                Logika aplikacji, wyszukiwanie i usługi przetwarzania
-                dokumentów.
-              </dd>
-            </div>
-            <div>
-              <dt>WPF i XAML</dt>
-              <dd>
-                Interfejs desktopowy oraz widoki powiązane z modelami widoku.
-              </dd>
-            </div>
-            <div>
-              <dt>SQLite</dt>
-              <dd>Lokalna baza danych w trybie przenośnym.</dd>
-            </div>
-            <div>
-              <dt>Ollama i RAG</dt>
-              <dd>
-                Wyszukiwanie fragmentów dokumentów oraz generowanie odpowiedzi z
-                odnośnikami do treści źródłowej.
-              </dd>
-            </div>
-            <div>
-              <dt>MSTest</dt>
-              <dd>
-                Testy importu dokumentów, wyszukiwania oraz obsługi odpowiedzi
-                modelu.
-              </dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>C# i .NET 8</li>
+            <li>WPF i XAML</li>
+            <li>SQLite</li>
+            <li>Ollama i RAG</li>
+            <li>MSTest</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/MedCompare"
             >Kod na GitHubie</a
           >
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">C# i .NET 8</th>
+              <td>
+                Logika aplikacji, wyszukiwanie i usługi przetwarzania
+                dokumentów.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">WPF i XAML</th>
+              <td>
+                Interfejs desktopowy oraz widoki powiązane z modelami widoku.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">SQLite</th>
+              <td>Lokalna baza danych w trybie przenośnym.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ollama i RAG</th>
+              <td>
+                Wyszukiwanie fragmentów dokumentów oraz generowanie odpowiedzi z
+                odnośnikami do treści źródłowej.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">MSTest</th>
+              <td>
+                Testy importu dokumentów, wyszukiwania oraz obsługi odpowiedzi
+                modelu.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Pytanie w aplikacji WPF</strong
+            ><span>Moduł asystenta dokument&#243;w</span>
+          </li>
+          <li>
+            <strong>Wyszukiwanie w SQLite</strong
+            ><span>Fragmenty zatwierdzonych dokument&#243;w</span>
+          </li>
+          <li>
+            <strong>Lokalny model w Ollamie</strong
+            ><span>Odpowiedź z cytatami</span>
+          </li>
+          <li>
+            <strong>Walidacja cytat&#243;w</strong
+            ><span>Por&#243;wnanie z przekazanymi fragmentami</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

@@ -739,3 +739,167 @@ article:target {
   color: var(--ink);
   font-size: 0.875rem;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes hero-enter {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-layout > *,
+  .project-hero > .wrap {
+    animation: hero-enter 320ms ease-out both;
+  }
+
+  .hero-layout > .featured {
+    animation-delay: 65ms;
+  }
+
+  .button,
+  .featured a {
+    transition:
+      background-color 160ms ease,
+      transform 160ms ease;
+  }
+
+  .project-list article {
+    transition:
+      border-color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease;
+  }
+
+  .project-row .visual {
+    transition: transform 160ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .project-list article:hover,
+  .button:hover {
+    transform: translateY(-2px);
+  }
+
+  .project-row:hover .visual {
+    transform: scale(1.035);
+  }
+
+  .featured a:hover {
+    transform: translateX(3px);
+  }
+}
+
+.project-tech,
+.project-architecture {
+  margin-bottom: 3.25rem;
+}
+
+.project-tech h2,
+.project-architecture h2 {
+  font-size: clamp(1.55rem, 3.5vw, 2.25rem);
+  margin-bottom: 1rem;
+}
+
+.project-stack-tags {
+  margin: 0;
+}
+
+.project-stack-tags li {
+  background: #203550;
+  overflow-wrap: anywhere;
+}
+
+.tech-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: var(--panel);
+}
+
+.tech-table th,
+.tech-table td {
+  padding: 0.75rem clamp(0.6rem, 2.5vw, 1.2rem);
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.tech-table thead {
+  background: #203550;
+}
+
+.tech-table thead th:first-child {
+  width: 34%;
+}
+
+.tech-table tbody th {
+  color: var(--accent);
+}
+
+.tech-table td {
+  color: var(--muted);
+}
+
+.architecture-flow {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.architecture-flow li {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+
+.architecture-flow li:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 1.5rem;
+  height: 1px;
+  background: var(--accent);
+  content: "";
+}
+
+.architecture-flow strong {
+  display: block;
+  color: var(--accent);
+}
+
+.architecture-flow span {
+  color: var(--muted);
+}
+
+.architecture-note {
+  margin-top: 0.85rem;
+  color: var(--muted);
+}
+
+@media (max-width: 740px) {
+  .architecture-flow {
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .architecture-flow li:not(:last-child)::after {
+    top: 100%;
+    left: 1.25rem;
+    width: 1px;
+    height: 0.85rem;
+  }
+}

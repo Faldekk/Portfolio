@@ -8,7 +8,7 @@
       content="Prognozy tygodniowej zgłoszonej zachorowalności na grypę, COVID-19 i RSV dla 16 wojew&#243;dztw."
     />
     <title>Regionalny model epidemiologiczny | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -63,27 +63,12 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>Python i pandas</dt>
-              <dd>Przygotowują tygodniowe szeregi danych i cechy modelu.</dd>
-            </div>
-            <div>
-              <dt>scikit-learn</dt>
-              <dd>
-                HistGradientBoostingRegressor prognozuje zachorowalność dla
-                choroby, województwa i horyzontu.
-              </dd>
-            </div>
-            <div>
-              <dt>Backtest</dt>
-              <dd>
-                Porównuje wyniki dla kolejnych dat z prostymi metodami
-                odniesienia.
-              </dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>Python i pandas</li>
+            <li>scikit-learn</li>
+            <li>Backtest</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/flu_predict"
             >Kod na GitHubie</a
           >
@@ -100,6 +85,58 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python i pandas</th>
+              <td>Przygotowują tygodniowe szeregi danych i cechy modelu.</td>
+            </tr>
+            <tr>
+              <th scope="row">scikit-learn</th>
+              <td>
+                HistGradientBoostingRegressor prognozuje zachorowalność dla
+                choroby, województwa i horyzontu.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Backtest</th>
+              <td>
+                Porównuje wyniki dla kolejnych dat z prostymi metodami
+                odniesienia.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Dane tygodniowe</strong
+            ><span>Choroba, wojew&#243;dztwo i zachorowalność</span>
+          </li>
+          <li>
+            <strong>Przygotowanie cech</strong
+            ><span>Historia i horyzont prognozy</span>
+          </li>
+          <li>
+            <strong>Model scikit-learn</strong
+            ><span>Prognoza od 1 do 8 tygodni</span>
+          </li>
+          <li>
+            <strong>Raporty CSV</strong
+            ><span>Wyniki dla wybranego regionu lub całej Polski</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

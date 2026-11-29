@@ -8,7 +8,7 @@
       content="Lokalna konwersja tabel z pojedynczych plik&#243;w PDF lub całych folder&#243;w do Excela."
     />
     <title>PDF → OCR → XLSX | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -61,35 +61,14 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>Python</dt>
-              <dd>
-                Łączy etapy przygotowania obrazu, rozpoznania tekstu i eksportu
-                danych.
-              </dd>
-            </div>
-            <div>
-              <dt>Docling i TableFormer</dt>
-              <dd>Rozpoznają układ dokumentu i strukturę tabel.</dd>
-            </div>
-            <div>
-              <dt>OpenCV</dt>
-              <dd>
-                Przetwarza obrazy skan&#243;w używane przez kolejne etapy
-                konwersji.
-              </dd>
-            </div>
-            <div>
-              <dt>Tesseract, RapidOCR lub EasyOCR</dt>
-              <dd>Odczytują tekst widoczny na obrazie.</dd>
-            </div>
-            <div>
-              <dt>openpyxl</dt>
-              <dd>Zapisuje dane w kom&#243;rkach pliku XLSX.</dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>Python</li>
+            <li>Docling i TableFormer</li>
+            <li>OpenCV</li>
+            <li>Tesseract, RapidOCR lub EasyOCR</li>
+            <li>openpyxl</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/PDFtoXLSX"
             >Kod na GitHubie</a
           >
@@ -106,6 +85,64 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python</th>
+              <td>
+                Łączy etapy przygotowania obrazu, rozpoznania tekstu i eksportu
+                danych.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Docling i TableFormer</th>
+              <td>Rozpoznają układ dokumentu i strukturę tabel.</td>
+            </tr>
+            <tr>
+              <th scope="row">OpenCV</th>
+              <td>
+                Przetwarza obrazy skan&#243;w używane przez kolejne etapy
+                konwersji.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Tesseract, RapidOCR lub EasyOCR</th>
+              <td>Odczytują tekst widoczny na obrazie.</td>
+            </tr>
+            <tr>
+              <th scope="row">openpyxl</th>
+              <td>Zapisuje dane w kom&#243;rkach pliku XLSX.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Plik lub folder PDF</strong><span>Dokumenty wejściowe</span>
+          </li>
+          <li>
+            <strong>Przygotowanie skanu i OCR</strong
+            ><span>Obraz i rozpoznany tekst</span>
+          </li>
+          <li>
+            <strong>Docling</strong
+            ><span>Wykrywanie układu i struktury tabel</span>
+          </li>
+          <li>
+            <strong>Eksport</strong><span>Arkusze XLSX i raport JSON</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

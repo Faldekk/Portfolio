@@ -8,7 +8,7 @@
       content="Aplikacja Windows wyliczająca planowane terminy z harmonogramu szczepień."
     />
     <title>Vaccindate | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -60,26 +60,12 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>C# i .NET</dt>
-              <dd>
-                Kod odczytuje harmonogram, oblicza daty i porządkuje wyniki
-                chronologicznie.
-              </dd>
-            </div>
-            <div>
-              <dt>WPF i XAML</dt>
-              <dd>
-                Budują okna aplikacji, formularz daty i widoki wynik&#243;w.
-              </dd>
-            </div>
-            <div>
-              <dt>JSON</dt>
-              <dd>Przechowuje dane harmonogramu używanego w obliczeniach.</dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>C# i .NET</li>
+            <li>WPF i XAML</li>
+            <li>JSON</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/VaccinDate"
             >Kod na GitHubie</a
           >
@@ -96,6 +82,50 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">C# i .NET</th>
+              <td>
+                Kod odczytuje harmonogram, oblicza daty i porządkuje wyniki
+                chronologicznie.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">WPF i XAML</th>
+              <td>
+                Budują okna aplikacji, formularz daty i widoki wynik&#243;w.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">JSON</th>
+              <td>Przechowuje dane harmonogramu używanego w obliczeniach.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li><strong>Formularz WPF</strong><span>Data urodzenia</span></li>
+          <li>
+            <strong>Kalkulator C#</strong
+            ><span>Odczyt harmonogramu JSON i wyliczenie dat</span>
+          </li>
+          <li>
+            <strong>Widok wynik&#243;w</strong
+            ><span>Terminy, kt&#243;re minęły, oraz kolejne terminy</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">

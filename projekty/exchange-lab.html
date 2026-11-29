@@ -8,7 +8,7 @@
       content="Symulator handlu kryptowalutami i własny silnik kojarzenia zleceń w C++."
     />
     <title>Exchange Lab | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -62,27 +62,12 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>C++20</dt>
-              <dd>
-                Silnik utrzymuje księgę zleceń i dopasowuje zlecenia kupna do
-                zleceń sprzedaży.
-              </dd>
-            </div>
-            <div>
-              <dt>Vite</dt>
-              <dd>Uruchamia i buduje przeglądarkowy interfejs symulatora.</dd>
-            </div>
-            <div>
-              <dt>Binance Spot API</dt>
-              <dd>
-                Dostarcza publiczne dane rynkowe dla BTC, ETH i SOL. Zlecenia
-                użytkownika są realizowane w symulacji.
-              </dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>C++20</li>
+            <li>Vite</li>
+            <li>Binance Spot API</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/Matching_engineCPP"
             >Kod na GitHubie</a
           >
@@ -99,6 +84,59 @@
           </div>
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">C++20</th>
+              <td>
+                Silnik utrzymuje księgę zleceń i dopasowuje zlecenia kupna do
+                zleceń sprzedaży.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Vite</th>
+              <td>Uruchamia i buduje przeglądarkowy interfejs symulatora.</td>
+            </tr>
+            <tr>
+              <th scope="row">Binance Spot API</th>
+              <td>
+                Dostarcza publiczne dane rynkowe dla BTC, ETH i SOL. Zlecenia
+                użytkownika są realizowane w symulacji.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Interfejs webowy</strong
+            ><span>Zlecenia i podgląd portfela</span>
+          </li>
+          <li>
+            <strong>API symulatora</strong
+            ><span>Obsługa wirtualnych zleceń</span>
+          </li>
+          <li>
+            <strong>Symulacja na danych Binance</strong
+            ><span>Rozliczenia według głębokości rynku</span>
+          </li>
+          <li><strong>Wynik</strong><span>Realizacje i stan portfela</span></li>
+        </ol>
+        <p class="architecture-note">
+          Schemat pokazuje tryb symulacji na danych Binance. Projekt zawiera też
+          osobny silnik z własną księgą zleceń.
+        </p>
+      </section>
     </main>
     <footer>
       <div class="wrap">

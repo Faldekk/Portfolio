@@ -8,7 +8,7 @@
       content="Eksperyment z treningiem modelu znakowego w PyTorch i czatem korzystającym z zapisanych wag."
     />
     <title>AI Chatbot | Portfolio</title>
-    <link rel="stylesheet" href="../style.css?v=3" />
+    <link rel="stylesheet" href="../style.css?v=5" />
     <link
       rel="icon"
       type="image/png"
@@ -62,32 +62,69 @@
           class="project-sidebar project-content"
           aria-labelledby="technologie"
         >
-          <h2 id="technologie">Technologie i ich rola</h2>
-          <dl class="tech-list">
-            <div>
-              <dt>Python</dt>
-              <dd>Skrypty przygotowują dane treningowe i obsługują rozmowę.</dd>
-            </div>
-            <div>
-              <dt>PyTorch</dt>
-              <dd>
-                Umożliwia zdefiniowanie i trenowanie sieci neuronowej na
-                sekwencjach znak&#243;w.
-              </dd>
-            </div>
-            <div>
-              <dt>CUDA</dt>
-              <dd>
-                Skrypt wybiera GPU przez CUDA, gdy jest dostępne. W pozostałych
-                przypadkach trening działa na CPU.
-              </dd>
-            </div>
-          </dl>
+          <h2 id="technologie">Stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>Python</li>
+            <li>PyTorch</li>
+            <li>CUDA</li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/Chatbot"
             >Kod na GitHubie</a
           >
         </aside>
       </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Python</th>
+              <td>Skrypty przygotowują dane treningowe i obsługują rozmowę.</td>
+            </tr>
+            <tr>
+              <th scope="row">PyTorch</th>
+              <td>
+                Umożliwia zdefiniowanie i trenowanie sieci neuronowej na
+                sekwencjach znak&#243;w.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">CUDA</th>
+              <td>
+                Skrypt wybiera GPU przez CUDA, gdy jest dostępne. W pozostałych
+                przypadkach trening działa na CPU.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Schemat architektury</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Plik tekstowy</strong
+            ><span>Alfabet i sekwencje znak&#243;w</span>
+          </li>
+          <li>
+            <strong>Trening w PyTorch</strong
+            ><span>Model przewiduje kolejny znak</span>
+          </li>
+          <li>
+            <strong>Zapisane wagi</strong
+            ><span>Wagi i słownik znak&#243;w</span>
+          </li>
+          <li>
+            <strong>Czat w terminalu</strong
+            ><span>Wczytanie modelu i generowanie tekstu</span>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer>
       <div class="wrap">
