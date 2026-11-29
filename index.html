@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio" />
     <title>Portfolio programistyczne</title>
-    <link rel="stylesheet" href="style.css?v=2" />
+    <link rel="stylesheet" href="style.css?v=3" />
     <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
   </head>
   <body id="gora">
@@ -43,9 +43,16 @@
               ><strong>Exchange Lab</strong
               ><small>Silnik kojarzenia zleceń w C++</small></a
             >
-            <a href="projekty/symulator-wywiadu.html"
-              ><strong>Symulator wywiadu lekarskiego</strong
-              ><small>Rozmowa z wirtualnym pacjentem</small></a
+            <a href="projekty/medcompare.html"
+              ><strong>MedCompare</strong
+              ><small>Wyszukiwanie leków i znanych interakcji</small></a
+            >
+            <a href="projekty/prognozowanie-grypy.html"
+              ><strong>Regionalny model epidemiologiczny</strong
+              ><small
+                >Prognozy zachorowań na grypę, COVID-19 i RSV według
+                województw</small
+              ></a
             >
           </aside>
         </div>
@@ -95,11 +102,74 @@
         </form>
         <p class="results" role="status" hidden></p>
         <div class="project-list">
+          <article>
+            <a
+              class="project-row"
+              href="projekty/ai-chatbot.html"
+              aria-label="AI Chatbot"
+              aria-describedby="status-ai-chatbot"
+            >
+              <div class="visual chat" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>AI Chatbot</h3>
+                <span
+                  class="project-status project-status--prototype"
+                  id="status-ai-chatbot"
+                  ><span aria-hidden="true">🧪</span> Prototyp</span
+                >
+                <p>
+                  Eksperyment z treningiem modelu znakowego w PyTorch i czatem
+                  korzystającym z zapisanych wag.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>PyTorch</span></span
+                >
+              </div>
+            </a>
+          </article>
+
+          <article>
+            <a
+              class="project-row"
+              href="projekty/dashpol.html"
+              aria-label="DashPol"
+              aria-describedby="status-dashpol"
+            >
+              <div class="visual dash" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>DashPol</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-dashpol"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
+                <p>
+                  Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty
+                  na publicznych źr&#243;dłach danych.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>JavaScript</span
+                  ><span>Eurostat</span></span
+                >
+              </div>
+            </a>
+          </article>
+
           <article id="exchange-lab">
             <a
               class="project-row"
               href="projekty/exchange-lab.html"
               aria-label="Exchange Lab"
+              aria-describedby="status-exchange-lab"
             >
               <div class="visual market" aria-hidden="true">
                 <div class="bars">
@@ -110,6 +180,12 @@
               </div>
               <div class="project-copy">
                 <h3>Exchange Lab</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-exchange-lab"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
                 <p>
                   Symulator handlu kryptowalutami i własny silnik kojarzenia
                   zleceń w C++.
@@ -124,65 +200,24 @@
             </a>
           </article>
 
-          <article id="symulator-wywiadu">
-            <a
-              class="project-row"
-              href="projekty/symulator-wywiadu.html"
-              aria-label="Symulator wywiadu lekarskiego"
-            >
-              <div class="visual chat" aria-hidden="true">
-                <div class="bubbles"><i></i><i></i><i></i></div>
-              </div>
-              <div class="project-copy">
-                <h3>Symulator wywiadu lekarskiego</h3>
-                <p>
-                  Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem
-                  i lokalnym modelem językowym.
-                </p>
-              </div>
-              <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>FastAPI</span
-                  ><span>Ollama</span></span
-                >
-              </div>
-            </a>
-          </article>
-          <article>
-            <a
-              class="project-row"
-              href="projekty/dashpol.html"
-              aria-label="DashPol"
-            >
-              <div class="visual dash" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
-              <div class="project-copy">
-                <h3>DashPol</h3>
-                <p>
-                  Dashboard polskiej gospodarki i rynk&#243;w finansowych oparty
-                  na publicznych źr&#243;dłach danych.
-                </p>
-              </div>
-              <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>JavaScript</span
-                  ><span>Eurostat</span></span
-                >
-              </div>
-            </a>
-          </article>
           <article>
             <a
               class="project-row"
               href="projekty/lol-player-viewer.html"
               aria-label="LoL Player Viewer"
+              aria-describedby="status-lol-player-viewer"
             >
               <div class="visual game" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
                 <h3>LoL Player Viewer</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-lol-player-viewer"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
                 <p>
                   Aplikacja Windows do przeglądania rang i historii mecz&#243;w
                   League of Legends.
@@ -196,17 +231,56 @@
               </div>
             </a>
           </article>
+
+          <article>
+            <a
+              class="project-row"
+              href="projekty/medcompare.html"
+              aria-label="MedCompare"
+              aria-describedby="status-medcompare"
+            >
+              <div class="visual paper" aria-hidden="true">
+                <div class="motif"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>MedCompare</h3>
+                <span
+                  class="project-status project-status--prototype"
+                  id="status-medcompare"
+                  ><span aria-hidden="true">🧪</span> Prototyp</span
+                >
+                <p>
+                  Aplikacja Windows do wyszukiwania informacji o lekach, znanych
+                  interakcji i kodów ICD-11.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>C#</span><span>WPF</span><span>SQLite</span
+                  ><span>Ollama</span></span
+                >
+              </div>
+            </a>
+          </article>
+
           <article>
             <a
               class="project-row"
               href="projekty/pdf-ocr-xlsx.html"
               aria-label="PDF → OCR → XLSX"
+              aria-describedby="status-pdf-ocr-xlsx"
             >
               <div class="visual paper" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
                 <h3>PDF → OCR → XLSX</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-pdf-ocr-xlsx"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
                 <p>
                   Lokalna konwersja tabel z pojedynczych plik&#243;w PDF lub
                   całych folder&#243;w do Excela.
@@ -220,17 +294,25 @@
               </div>
             </a>
           </article>
+
           <article>
             <a
               class="project-row"
               href="projekty/prognozowanie-grypy.html"
               aria-label="Regionalny model epidemiologiczny"
+              aria-describedby="status-prognozowanie-grypy"
             >
               <div class="visual dash" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
                 <h3>Regionalny model epidemiologiczny</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-prognozowanie-grypy"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
                 <p>
                   Prognozy tygodniowej zgłoszonej zachorowalności na grypę,
                   COVID-19 i RSV dla 16 wojew&#243;dztw.
@@ -244,17 +326,55 @@
             </a>
           </article>
 
+          <article id="symulator-wywiadu">
+            <a
+              class="project-row"
+              href="projekty/symulator-wywiadu.html"
+              aria-label="Symulator wywiadu lekarskiego"
+              aria-describedby="status-symulator-wywiadu"
+            >
+              <div class="visual chat" aria-hidden="true">
+                <div class="bubbles"><i></i><i></i><i></i></div>
+              </div>
+              <div class="project-copy">
+                <h3>Symulator wywiadu lekarskiego</h3>
+                <span
+                  class="project-status project-status--in-progress"
+                  id="status-symulator-wywiadu"
+                  ><span aria-hidden="true">🚧</span> Prace trwają</span
+                >
+                <p>
+                  Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem
+                  i lokalnym modelem językowym.
+                </p>
+              </div>
+              <div class="project-stack">
+                <span class="tags"
+                  ><span>Python</span><span>FastAPI</span
+                  ><span>Ollama</span></span
+                >
+              </div>
+            </a>
+          </article>
+
           <article>
             <a
               class="project-row"
               href="projekty/vaccindate.html"
               aria-label="Vaccindate"
+              aria-describedby="status-vaccindate"
             >
               <div class="visual paper" aria-hidden="true">
                 <div class="motif"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="project-copy">
                 <h3>Vaccindate</h3>
+                <span
+                  class="project-status project-status--ready"
+                  id="status-vaccindate"
+                  ><span aria-hidden="true">✅</span> Gotowy do
+                  demonstracji</span
+                >
                 <p>
                   Aplikacja Windows wyliczająca planowane terminy z harmonogramu
                   szczepień.
@@ -263,29 +383,6 @@
               <div class="project-stack">
                 <span class="tags"
                   ><span>C#</span><span>WPF</span><span>JSON</span></span
-                >
-              </div>
-            </a>
-          </article>
-          <article>
-            <a
-              class="project-row"
-              href="projekty/ai-chatbot.html"
-              aria-label="AI Chatbot"
-            >
-              <div class="visual chat" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
-              <div class="project-copy">
-                <h3>AI Chatbot</h3>
-                <p>
-                  Eksperyment z treningiem modelu znakowego w PyTorch i czatem
-                  korzystającym z zapisanych wag.
-                </p>
-              </div>
-              <div class="project-stack">
-                <span class="tags"
-                  ><span>Python</span><span>PyTorch</span></span
                 >
               </div>
             </a>

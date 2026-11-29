@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="MedCompare to aplikacja Windows do wyszukiwania informacji o lekach, znanych interakcji i kodów ICD-11."
+    />
+    <title>MedCompare | Portfolio</title>
+    <link rel="stylesheet" href="../style.css?v=3" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>MedCompare</h1>
+          <p>
+            Aplikacja Windows do wyszukiwania informacji o lekach, znanych
+            interakcji i kodów ICD-11.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            MedCompare to projekt edukacyjny. Umożliwia wyszukiwanie produktów z
+            polskiego rejestru leków, przeglądanie substancji czynnych i
+            sprawdzanie, czy w zapisanej bazie znajduje się interakcja między
+            wybranymi substancjami. Zawiera również wyszukiwarkę kodów ICD-11,
+            historię operacji i dziennik audytu.
+          </p>
+          <p>
+            Asystent wspierany przez lokalną Ollamę wyszukuje fragmenty
+            Charakterystyk Produktów Leczniczych i generuje odpowiedź z
+            cytatami. Kod sprawdza, czy cytaty rzeczywiście pochodzą z
+            przekazanych, zatwierdzonych fragmentów. Zakres informacji zależy od
+            zawartości lokalnej bazy.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Technologie i ich rola</h2>
+          <dl class="tech-list">
+            <div>
+              <dt>C# i .NET 8</dt>
+              <dd>
+                Logika aplikacji, wyszukiwanie i usługi przetwarzania
+                dokumentów.
+              </dd>
+            </div>
+            <div>
+              <dt>WPF i XAML</dt>
+              <dd>
+                Interfejs desktopowy oraz widoki powiązane z modelami widoku.
+              </dd>
+            </div>
+            <div>
+              <dt>SQLite</dt>
+              <dd>Lokalna baza danych w trybie przenośnym.</dd>
+            </div>
+            <div>
+              <dt>Ollama i RAG</dt>
+              <dd>
+                Wyszukiwanie fragmentów dokumentów oraz generowanie odpowiedzi z
+                odnośnikami do treści źródłowej.
+              </dd>
+            </div>
+            <div>
+              <dt>MSTest</dt>
+              <dd>
+                Testy importu dokumentów, wyszukiwania oraz obsługi odpowiedzi
+                modelu.
+              </dd>
+            </div>
+          </dl>
+          <a class="button" href="https://github.com/Faldekk/MedCompare"
+            >Kod na GitHubie</a
+          >
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>
