@@ -8,7 +8,8 @@
       content="O mnie - studia, nauczanie programowania i zainteresowania."
     />
     <title>O mnie | Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=7" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css?v=9" />
     <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
   </head>
   <body>
@@ -25,6 +26,28 @@
         <div class="navlinks">
           <a href="index.html#projekty">Projekty</a
           ><a href="https://github.com/Faldekk">GitHub</a>
+        </div>
+        <div
+          class="theme-switch"
+          role="group"
+          aria-label="Motyw kolorystyczny"
+          hidden
+        >
+          <button
+            type="button"
+            data-theme-choice="light"
+            aria-label="Jasny motyw"
+            aria-pressed="true"
+          >
+            <span aria-hidden="true">☀</span></button
+          ><button
+            type="button"
+            data-theme-choice="dark"
+            aria-label="Ciemny motyw"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">☾</span>
+          </button>
         </div>
       </nav>
     </header>

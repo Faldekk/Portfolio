@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio" />
     <title>Portfolio programistyczne</title>
-    <link rel="stylesheet" href="style.css?v=6" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css?v=9" />
     <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
   </head>
   <body id="gora">
@@ -24,6 +25,28 @@
           <a href="#projekty">Projekty</a><a href="#technologie">Technologie</a>
           <a href="https://github.com/Faldekk">GitHub</a>
         </div>
+        <div
+          class="theme-switch"
+          role="group"
+          aria-label="Motyw kolorystyczny"
+          hidden
+        >
+          <button
+            type="button"
+            data-theme-choice="light"
+            aria-label="Jasny motyw"
+            aria-pressed="true"
+          >
+            <span aria-hidden="true">☀</span></button
+          ><button
+            type="button"
+            data-theme-choice="dark"
+            aria-label="Ciemny motyw"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">☾</span>
+          </button>
+        </div>
       </nav>
     </header>
     <main>
@@ -36,32 +59,37 @@
               integracje API, automatyzację pracy z danymi i modele uczenia
               maszynowego.
             </p>
-            <a class="button" href="#projekty">Zobacz wszystkie projekty</a>
+            <div class="hero-actions">
+              <a class="button" href="#projekty">Zobacz projekty</a
+              ><a class="button button-outline" href="o-mnie.html">O mnie</a>
+            </div>
           </div>
-          <aside class="featured" aria-labelledby="featured-title">
-            <h2 id="featured-title">Na początek</h2>
-            <a href="projekty/exchange-lab.html"
-              ><strong>Exchange Lab</strong
-              ><small
-                >Silnik kojarzenia zleceń w C++ i symulator handlu
-                kryptowalutami wykorzystujący dane rynkowe Binance.</small
-              ></a
-            >
-            <a href="projekty/medcompare.html"
-              ><strong>MedCompare</strong
-              ><small
-                >Aplikacja Windows z rejestrem leków, wyszukiwarką znanych
-                interakcji i asystentem cytującym dokumenty źródłowe.</small
-              ></a
-            >
-            <a href="projekty/prognozowanie-grypy.html"
-              ><strong>Regionalny model epidemiologiczny</strong
-              ><small
-                >Prognozy zachorowań na grypę, COVID-19 i RSV według województw
-                na maksymalnie 8 tygodni.</small
-              ></a
-            >
-          </aside>
+        </div>
+      </section>
+      <section class="wrap featured" aria-labelledby="featured-title">
+        <h2 id="featured-title">Na początek</h2>
+        <div class="featured-grid">
+          <a href="projekty/exchange-lab.html"
+            ><strong>Exchange Lab</strong
+            ><small
+              >Silnik kojarzenia zleceń w C++ i symulator handlu kryptowalutami
+              wykorzystujący dane rynkowe Binance.</small
+            ></a
+          >
+          <a href="projekty/medcompare.html"
+            ><strong>MedCompare</strong
+            ><small
+              >Aplikacja Windows z rejestrem leków, wyszukiwarką znanych
+              interakcji i asystentem cytującym dokumenty źródłowe.</small
+            ></a
+          >
+          <a href="projekty/prognozowanie-grypy.html"
+            ><strong>Regionalny model epidemiologiczny</strong
+            ><small
+              >Prognozy zachorowań na grypę, COVID-19 i RSV według województw na
+              maksymalnie 8 tygodni.</small
+            ></a
+          >
         </div>
       </section>
       <section class="projects wrap" id="projekty">
@@ -105,9 +133,6 @@
         <div class="project-list">
           <article>
             <div class="project-row">
-              <div class="visual chat" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -152,9 +177,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual dash" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -208,13 +230,6 @@
 
           <article id="exchange-lab">
             <div class="project-row">
-              <div class="visual market" aria-hidden="true">
-                <div class="bars">
-                  <i style="--w: 88%"></i><i style="--w: 65%"></i
-                  ><i style="--w: 42%"></i><i style="--w: 53%"></i
-                  ><i style="--w: 77%"></i>
-                </div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -268,9 +283,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual game" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -324,9 +336,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual paper" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -387,9 +396,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual paper" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -451,9 +457,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual dash" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -499,9 +502,6 @@
 
           <article id="symulator-wywiadu">
             <div class="project-row">
-              <div class="visual chat" aria-hidden="true">
-                <div class="bubbles"><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -554,9 +554,6 @@
 
           <article>
             <div class="project-row">
-              <div class="visual paper" aria-hidden="true">
-                <div class="motif"><i></i><i></i><i></i><i></i></div>
-              </div>
               <div class="project-copy">
                 <h3>
                   <a
