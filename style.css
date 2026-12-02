@@ -1209,13 +1209,13 @@ header {
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b1220;
-  --panel: #142033;
-  --line: #405777;
-  --ink: #f4f7fb;
-  --muted: #b6c7dc;
-  --accent: #7dd3fc;
-  --theme-active-ink: #071926;
+  --bg: #111111;
+  --panel: #191919;
+  --line: #383838;
+  --ink: #eeeeee;
+  --muted: #adadad;
+  --accent: #91bdf0;
+  --theme-active-ink: #101418;
 }
 
 [data-theme="dark"] header,
@@ -1235,8 +1235,7 @@ header {
 }
 
 [data-theme="dark"] .hero {
-  background:
-    radial-gradient(ellipse at 85% 18%, #193965, transparent 60%), #101d31;
+  background: #141414;
 }
 
 [data-theme="dark"] .hero-layout h1 span {
@@ -1246,7 +1245,7 @@ header {
 [data-theme="dark"] .featured-grid a,
 [data-theme="dark"] .button {
   border-color: var(--line);
-  box-shadow: 3px 3px 0 #070c15;
+  box-shadow: 3px 3px 0 #090909;
 }
 
 [data-theme="dark"] .featured-grid a:hover,
@@ -1255,7 +1254,7 @@ header {
 [data-theme="dark"] .tech-table thead,
 [data-theme="dark"] .about-icon,
 [data-theme="dark"] .project-status {
-  background: #203550;
+  background: #252525;
   color: var(--ink);
 }
 
@@ -1274,6 +1273,29 @@ header {
 
 [data-theme="dark"] .quick-filters button[aria-pressed="true"] {
   color: var(--theme-active-ink);
+}
+
+[data-theme="dark"] .hero::before {
+  display: none;
+}
+
+[data-theme="dark"] .button:not(.button-outline) {
+  background: var(--accent);
+  color: var(--theme-active-ink);
+}
+
+[data-theme="dark"] .button:not(.button-outline):hover {
+  background: #b6d5f7;
+}
+
+[data-theme="dark"] article:hover,
+[data-theme="dark"] article:target {
+  border-color: #69798a;
+  box-shadow: none;
+}
+
+[data-theme="dark"] .profile-portrait {
+  background: #252525;
 }
 
 @media (max-width: 700px) {
