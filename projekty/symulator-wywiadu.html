@@ -77,10 +77,10 @@
             swoje ustalenia z kartą przypadku i rozpoznaniem referencyjnym.
           </p>
           <p>
-            FastAPI udostępnia scenariusze i obsługuje rozmowę. Bielik
-            uruchamiany w Ollamie generuje wypowiedzi pacjenta, a backend
-            korzysta z kart YAML przy zwracaniu informacji o przypadku.
-            faster-whisper przepisuje nagranie, a Piper odczytuje odpowiedź.
+            FastAPI obsługuje rozmowę i odczytuje przypadki z SQLite. Bielik w
+            Ollamie generuje wypowiedzi pacjenta, faster-whisper przepisuje
+            nagrania, a Piper odczytuje odpowiedzi. Docker Compose uruchamia
+            aplikację, a na macOS łączy ją z Ollamą działającą na hoście.
           </p>
         </section>
         <aside
@@ -108,9 +108,49 @@
             <li>
               <a
                 class="technology-link"
+                data-technology="JavaScript"
+                href="../index.html?technology=JavaScript#projekty"
+                >JavaScript</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="SQLite"
+                href="../index.html?technology=SQLite#projekty"
+                >SQLite</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
                 data-technology="Ollama"
                 href="../index.html?technology=Ollama#projekty"
                 >Ollama</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="faster-whisper"
+                href="../index.html?technology=faster-whisper#projekty"
+                >faster-whisper</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Piper"
+                href="../index.html?technology=Piper#projekty"
+                >Piper</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Docker"
+                href="../index.html?technology=Docker#projekty"
+                >Docker</a
               >
             </li>
           </ul>
@@ -126,7 +166,7 @@
               oraz komunikat zwracany, gdy Ollama jest niedostępna.
             </p>
             <a
-              href="https://github.com/Faldekk/Symulator-wywiadu-lekarskiego/actions/runs/46273263614"
+              href="https://github.com/Faldekk/Symulator-wywiadu-lekarskiego/actions/runs/46775455755"
               >Zobacz wynik na GitHubie</a
             >
           </div>
@@ -145,34 +185,43 @@
             <tr>
               <th scope="row">HTML, CSS i JavaScript</th>
               <td>
-                Obsługują czat, nagrywanie pytania i wyświetlanie ustaleń
-                wizyty.
+                Interfejs czatu, nagrywanie pytań i prezentacja wyników wizyty.
               </td>
             </tr>
             <tr>
-              <th scope="row">Python i FastAPI</th>
+              <th scope="row">Python, FastAPI i Uvicorn</th>
               <td>
-                Backend udostępnia scenariusze i obsługuje zapytania z
-                interfejsu.
+                Backend obsługuje żądania z przeglądarki. Uvicorn uruchamia
+                serwer aplikacji.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">SQLite i YAML</th>
+              <td>
+                SQLite przechowuje scenariusze, pacjentów i rozpoznania.
+                Źródłowe pliki YAML służą do przygotowania bazy.
               </td>
             </tr>
             <tr>
               <th scope="row">Ollama i Bielik</th>
               <td>
-                Ollama uruchamia lokalny model Bielik, kt&#243;ry generuje
-                wypowiedzi pacjenta.
+                Ollama uruchamia lokalny model Bielik, który generuje wypowiedzi
+                pacjenta.
               </td>
             </tr>
             <tr>
               <th scope="row">faster-whisper i Piper</th>
               <td>
                 faster-whisper zamienia nagranie na tekst, a Piper odczytuje
-                odpowiedzi pacjenta.
+                odpowiedź pacjenta.
               </td>
             </tr>
             <tr>
-              <th scope="row">YAML</th>
-              <td>Przechowuje karty fikcyjnych przypadk&#243;w.</td>
+              <th scope="row">Docker i Docker Compose</th>
+              <td>
+                Budują i uruchamiają aplikację w kontenerze. Na macOS aplikacja
+                łączy się z Ollamą uruchomioną na hoście.
+              </td>
             </tr>
           </tbody>
         </table>
@@ -186,7 +235,7 @@
           </li>
           <li>
             <strong>Backend FastAPI</strong
-            ><span>Historia rozmowy i karta przypadku YAML</span>
+            ><span>Historia rozmowy i dane przypadku z SQLite</span>
           </li>
           <li>
             <strong>Bielik w Ollamie</strong
@@ -197,6 +246,11 @@
             ><span>Tekst lub odczyt odpowiedzi przez Piper</span>
           </li>
         </ol>
+        <p class="architecture-note">
+          Scenariusze YAML są importowane do SQLite. W konfiguracji macOS
+          backend działa w Dockerze i łączy się z lokalną Ollamą poza
+          kontenerem.
+        </p>
       </section>
     </main>
     <footer>
