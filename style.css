@@ -1310,3 +1310,126 @@ header {
     flex-wrap: wrap;
   }
 }
+
+.portfolio-extras {
+  margin-bottom: 3rem;
+}
+
+.portfolio-extras .about-card {
+  min-width: 0;
+  margin: 0;
+}
+
+.extra-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.extra-actions .button {
+  margin-top: 1rem;
+}
+
+.profile-copy .extra-actions {
+  align-items: baseline;
+}
+.music-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.music-intro {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2rem);
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--panel);
+}
+
+.music-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border-radius: 16px;
+  color: #d3f0ff;
+  background: radial-gradient(ellipse at 70% 22%, #215d79, transparent 70%),
+    #10293d;
+}
+
+.music-art span {
+  position: absolute;
+  inset: auto auto 0.8rem 1rem;
+  font: 0.8rem monospace;
+}
+
+.music-record {
+  width: 61%;
+  max-width: 250px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #6b9db6;
+  background: radial-gradient(circle, #10293d 0 3%, #85dcff 3.5% 21%, transparent 22%),
+    repeating-radial-gradient(circle, #17394d 0 4px, #2b5368 5px 6px);
+  box-shadow: 12px 16px 30px #051524a8;
+}
+
+.music-copy h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.35rem, 5.7vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.07em;
+  overflow-wrap: anywhere;
+}
+
+.music-copy p {
+  max-width: 44ch;
+  color: var(--muted);
+}
+
+.music-copy .music-label {
+  margin-top: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.music-copy .button {
+  margin-top: 0.4rem;
+}
+
+.music-player {
+  min-width: 0;
+}
+
+.music-player iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+.music-page-link[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+@media (max-width: 700px) {
+  .music-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .music-art {
+    aspect-ratio: 2 / 1;
+  }
+
+  .music-record {
+    max-width: 160px;
+  }
+}

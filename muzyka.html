@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Moja playlista do programowania Localhost:music."
+    />
+    <title>Muzyka | Portfolio</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css?v=16" />
+    <link rel="icon" type="image/png" sizes="64x64" href="computer-icon.png" />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="index.html"
+          ><img
+            src="computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="index.html#projekty">Projekty</a
+          >
+          <a href="o-mnie.html">O mnie</a>
+          <a class="music-page-link" href="muzyka.html" aria-current="page">Muzyka</a>
+          <a href="https://github.com/Faldekk">GitHub</a>
+        </div>
+        <div
+          class="theme-switch"
+          role="group"
+          aria-label="Motyw kolorystyczny"
+          hidden
+        >
+          <button
+            type="button"
+            data-theme-choice="light"
+            aria-label="Jasny motyw"
+            aria-pressed="true"
+          >
+            <span aria-hidden="true">☀</span></button
+          ><button
+            type="button"
+            data-theme-choice="dark"
+            aria-label="Ciemny motyw"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="wrap music-page" aria-labelledby="muzyka-title">
+        <div class="music-intro">
+          <div class="music-art" aria-hidden="true">
+            <div class="music-record"></div>
+            <span>~/music</span>
+          </div>
+          <div class="music-copy">
+            <p class="music-label">Muzyka do programowania</p>
+            <h1 id="muzyka-title">Localhost:<wbr />music</h1>
+            <p>
+              Muzyka jest dla mnie ważną częścią programowania. Pomaga mi się
+              skupić, zwłaszcza gdy na dłużej siadam do kodu. Podtrzymuje humor i
+              kreatywność.
+            </p>
+            <a class="button" href="https://open.spotify.com/playlist/0974ev37E1BQfNzf0lFSyd">
+              Otwórz w Spotify <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="music-player">
+          <iframe
+            src="https://open.spotify.com/embed/playlist/0974ev37E1BQfNzf0lFSyd"
+            title="Localhost:music — playlista Spotify"
+            height="352"
+            loading="lazy"
+            allow="encrypted-media; fullscreen; picture-in-picture"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap"><a href="index.html">Wróć do portfolio</a></div>
+    </footer>
+  </body>
+</html>
