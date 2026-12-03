@@ -12,7 +12,7 @@ W zakładce [O mnie](https://faldekk.github.io/Portfolio/o-mnie.html) są linki 
 
 ## Jak uruchomić lokalnie?
 
-Otwórz `index.html` w przeglądarce. Strona jest napisana w HTML, CSS i JavaScripcie i nie wymaga instalacji pakietów. Podstrony są w katalogu `projekty/`, a wyszukiwanie i filtrowanie w `project-filters.js`.
+Otwórz `index.html` w przeglądarce. Strona jest napisana w HTML, CSS i JavaScripcie i nie wymaga instalacji pakietów. Podstrony projektów są w katalogu `projekty/`. Grafiki są w `assets/images/`, style w `assets/css/`, a skrypty motywu oraz filtrowania w `assets/js/`.
 
 ## Publikacja
 

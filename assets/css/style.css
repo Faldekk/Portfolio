@@ -996,7 +996,7 @@ main > .about-card:last-child {
 .profile-portrait::after {
   position: absolute;
   inset: 0;
-  background: url("portrait.jpg") 55% 36% / cover no-repeat;
+  background: url("../images/portrait.jpg") 55% 36% / cover no-repeat;
   filter: brightness(1.18);
   content: "";
 }
@@ -1362,7 +1362,7 @@ header {
   inset: 0;
   content: "";
   background: var(--accent);
-  mask: url("music-notes.svg") center top repeat;
+  mask: url("../images/music-notes.svg") center top repeat;
   opacity: 0.12;
   pointer-events: none;
 }
