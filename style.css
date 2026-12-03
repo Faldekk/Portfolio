@@ -1342,6 +1342,8 @@ header {
 }
 
 .music-intro {
+  position: relative;
+  overflow: hidden;
   display: grid;
   gap: clamp(1.25rem, 3vw, 2rem);
   padding: clamp(1rem, 4vw, 2.5rem);
@@ -1350,35 +1352,22 @@ header {
   background: var(--panel);
 }
 
-.music-art {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 220px;
-  aspect-ratio: 5 / 4;
-  overflow: hidden;
-  border-radius: 16px;
-  color: #d3f0ff;
-  background: radial-gradient(ellipse at 70% 22%, #215d79, transparent 70%),
-    #10293d;
-}
-
-.music-art span {
+.music-notes {
   position: absolute;
-  inset: auto auto 0.8rem 1rem;
-  font: 0.8rem monospace;
+  inset: auto 0.6rem -0.5rem auto;
+  color: var(--accent);
+  font-size: clamp(4rem, 11vw, 8rem);
+  font-weight: 800;
+  line-height: 1;
+  opacity: 0.13;
+  pointer-events: none;
+  transform: rotate(-12deg);
 }
 
-.music-record {
-  width: 61%;
-  max-width: 250px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 1px solid #6b9db6;
-  background: radial-gradient(circle, #10293d 0 3%, #85dcff 3.5% 21%, transparent 22%),
-    repeating-radial-gradient(circle, #17394d 0 4px, #2b5368 5px 6px);
-  box-shadow: 12px 16px 30px #051524a8;
+.music-copy {
+  position: relative;
 }
+
 
 .music-copy h1 {
   margin: 0 0 1rem;
@@ -1423,13 +1412,5 @@ header {
 @media (max-width: 700px) {
   .music-page {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .music-art {
-    aspect-ratio: 2 / 1;
-  }
-
-  .music-record {
-    max-width: 160px;
   }
 }
