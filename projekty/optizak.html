@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Planowana aplikacja do porównywania kosztów zakupów, dojazdów i czasu studentów."
+    />
+    <title>OptiŻak | Portfolio</title>
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../style.css?v=11" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="../computer-icon.png"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Nawigacja główna">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../computer-icon.png"
+            width="30"
+            height="30"
+            alt=""
+          />Portfolio</a
+        >
+        <div class="navlinks">
+          <a href="../index.html#projekty">Wszystkie projekty</a>
+        </div>
+        <div
+          class="theme-switch"
+          role="group"
+          aria-label="Motyw kolorystyczny"
+          hidden
+        >
+          <button
+            type="button"
+            data-theme-choice="light"
+            aria-label="Jasny motyw"
+            aria-pressed="true"
+          >
+            <span aria-hidden="true">☀</span></button
+          ><button
+            type="button"
+            data-theme-choice="dark"
+            aria-label="Ciemny motyw"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero project-hero">
+        <div class="wrap">
+          <h1>OptiŻak</h1>
+          <span class="project-status project-status--planning"
+            ><span aria-hidden="true">🗓️</span> Planowanie</span
+          >
+          <p>
+            Planowana aplikacja do porównywania kosztów zakupów, dojazdów i
+            czasu studentów.
+          </p>
+        </div>
+      </section>
+      <div class="wrap project-layout">
+        <section class="project-description" aria-labelledby="opis">
+          <h2 id="opis">O projekcie</h2>
+          <p>
+            OptiŻak ma pomóc studentom planować zakupy i codzienne sprawy w
+            mieście. Przy porównywaniu wariantów ma uwzględniać cenę, koszt
+            dojazdu, czas oraz dostępność usług i preferencje użytkownika.
+          </p>
+          <p>
+            Pierwsza wersja ma obejmować mapę cen i kalkulator łącznego kosztu.
+            Kolejne etapy przewidują optymalizację koszyka i trasy oraz
+            dopasowywanie terminów do planu dnia.
+          </p>
+        </section>
+        <aside
+          class="project-sidebar project-content"
+          aria-labelledby="technologie"
+        >
+          <h2 id="technologie">Planowany stos technologiczny</h2>
+          <ul class="tags project-stack-tags">
+            <li>
+              <a
+                class="technology-link"
+                data-technology="React"
+                href="../index.html?technology=React#projekty"
+                >React</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="TypeScript"
+                href="../index.html?technology=TypeScript#projekty"
+                >TypeScript</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="C#"
+                href="../index.html?technology=C%23#projekty"
+                >C#</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="ASP.NET Core"
+                href="../index.html?technology=ASP.NET%20Core#projekty"
+                >ASP.NET Core</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Python"
+                href="../index.html?technology=Python#projekty"
+                >Python</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="OR-Tools"
+                href="../index.html?technology=OR-Tools#projekty"
+                >OR-Tools</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="PostgreSQL"
+                href="../index.html?technology=PostgreSQL#projekty"
+                >PostgreSQL</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="PostGIS"
+                href="../index.html?technology=PostGIS#projekty"
+                >PostGIS</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Docker"
+                href="../index.html?technology=Docker#projekty"
+                >Docker</a
+              >
+            </li>
+          </ul>
+          <a class="button" href="https://github.com/Faldekk/OptiZak"
+            >Repozytorium i plan rozwoju</a
+          >
+        </aside>
+      </div>
+      <section class="wrap project-tech" aria-labelledby="role-technologii">
+        <h2 id="role-technologii">Planowane technologie i ich rola</h2>
+        <table class="tech-table" aria-labelledby="role-technologii">
+          <thead>
+            <tr>
+              <th scope="col">Technologia</th>
+              <th scope="col">Rola w projekcie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">React, TypeScript i Tailwind CSS</th>
+              <td>
+                Interfejs mapy cen, kalkulatora kosztów i planowania dnia.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">C# i ASP.NET Core</th>
+              <td>API udostępniające dane i koordynujące obliczenia.</td>
+            </tr>
+            <tr>
+              <th scope="row">Python i Google OR-Tools</th>
+              <td>
+                Silnik do porównywania koszyków, tras i harmonogramów pod
+                zadanymi ograniczeniami.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">PostgreSQL i PostGIS</th>
+              <td>Dane o cenach, produktach i lokalizacjach.</td>
+            </tr>
+            <tr>
+              <th scope="row">Docker</th>
+              <td>Powtarzalne środowisko uruchamiania komponentów.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura">
+        <h2 id="architektura">Planowany przepływ danych</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Interfejs React</strong
+            ><span>Budżet, preferencje i plan dnia</span>
+          </li>
+          <li>
+            <strong>API ASP.NET Core</strong
+            ><span>Dane cenowe i przestrzenne z PostgreSQL i PostGIS</span>
+          </li>
+          <li>
+            <strong>Silnik Python</strong
+            ><span>Porównanie wariantów i wyliczenie kosztu</span>
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="../index.html#projekty">Wróć do projektów</a>
+      </div>
+    </footer>
+  </body>
+</html>
