@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460">
+  <defs>
+    <g id="eighth">
+      <ellipse cx="9" cy="33" rx="8" ry="5.5" transform="rotate(-20 9 33)"/>
+      <path d="M16 31V4c6 7 15 8 12 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="pair">
+      <ellipse cx="9" cy="36" rx="8" ry="5.5" transform="rotate(-20 9 36)"/>
+      <ellipse cx="33" cy="31" rx="8" ry="5.5" transform="rotate(-20 33 31)"/>
+      <path d="M16 34V10l24-5v24M16 16l24-5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <use href="#pair" transform="translate(62 68) rotate(-17)"/>
+  <use href="#eighth" transform="translate(418 46) rotate(13) scale(.8)"/>
+  <use href="#eighth" opacity=".65" transform="translate(265 202) rotate(-13) scale(.65)"/>
+  <use href="#pair" transform="translate(547 278) rotate(15) scale(.88)"/>
+  <use href="#eighth" transform="translate(132 359) rotate(10)"/>
+  <use href="#pair" opacity=".65" transform="translate(358 398) rotate(-9) scale(.65)"/>
+</svg>
