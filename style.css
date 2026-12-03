@@ -1342,8 +1342,6 @@ header {
 }
 
 .music-intro {
-  position: relative;
-  overflow: hidden;
   display: grid;
   gap: clamp(1.25rem, 3vw, 2rem);
   padding: clamp(1rem, 4vw, 2.5rem);
@@ -1352,22 +1350,13 @@ header {
   background: var(--panel);
 }
 
-.music-notes {
-  position: absolute;
-  inset: auto 0.6rem -0.5rem auto;
-  color: var(--accent);
-  font-size: clamp(4rem, 11vw, 8rem);
-  font-weight: 800;
-  line-height: 1;
-  opacity: 0.13;
-  pointer-events: none;
-  transform: rotate(-12deg);
+.music-background {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='250' viewBox='0 0 320 250'%3E%3Cg fill='%2300678d' fill-opacity='.16'%3E%3Cpath d='M28 0v34a9 6 0 1 1-4-5V3l25-5v31a9 6 0 1 1-4-5V3z' transform='translate(40 45) rotate(-17)'/%3E%3Cpath d='M19 0v28a8 6 0 1 1-4-5V0h4c1 6 12 7 11 15-3-4-7-5-11-7z' transform='translate(229 148) rotate(16)'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-.music-copy {
-  position: relative;
+[data-theme="dark"] .music-background {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='250' viewBox='0 0 320 250'%3E%3Cg fill='%238cddff' fill-opacity='.15'%3E%3Cpath d='M28 0v34a9 6 0 1 1-4-5V3l25-5v31a9 6 0 1 1-4-5V3z' transform='translate(40 45) rotate(-17)'/%3E%3Cpath d='M19 0v28a8 6 0 1 1-4-5V0h4c1 6 12 7 11 15-3-4-7-5-11-7z' transform='translate(229 148) rotate(16)'/%3E%3C/g%3E%3C/svg%3E");
 }
-
 
 .music-copy h1 {
   margin: 0 0 1rem;
