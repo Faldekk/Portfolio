@@ -128,6 +128,14 @@
             <li>
               <a
                 class="technology-link"
+                data-technology="FastAPI"
+                href="../index.html?technology=FastAPI#projekty"
+                >FastAPI</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
                 data-technology="OR-Tools"
                 href="../index.html?technology=OR-Tools#projekty"
                 >OR-Tools</a
@@ -181,18 +189,33 @@
             </tr>
             <tr>
               <th scope="row">C# i ASP.NET Core</th>
-              <td>API udostępniające dane i koordynujące obliczenia.</td>
-            </tr>
-            <tr>
-              <th scope="row">Python i Google OR-Tools</th>
               <td>
-                Silnik do porównywania koszyków, tras i harmonogramów pod
-                zadanymi ograniczeniami.
+                Modularny backend obsługuje logikę biznesową, logowanie i
+                uprawnienia. Koordynuje optymalizację i sprawdza wyniki przed
+                pokazaniem planu.
               </td>
             </tr>
             <tr>
-              <th scope="row">PostgreSQL i PostGIS</th>
-              <td>Dane o cenach, produktach i lokalizacjach.</td>
+              <th scope="row">Python, FastAPI i Google OR-Tools</th>
+              <td>
+                Bezstanowy komponent przyjmuje zadania przez wewnętrzne REST API
+                i zwraca rozwiązanie oraz status obliczeń. Korzysta wyłącznie z
+                danych przekazanych w żądaniu.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">PostgreSQL, PostGIS i Entity Framework Core</th>
+              <td>
+                Baza przechowuje trwałe dane aplikacji. Backend odczytuje ceny i
+                lokalizacje oraz wykonuje zapytania przestrzenne.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">OSRM lub Valhalla</th>
+              <td>
+                Planowany dostawca czasów przejazdu i odległości między
+                lokalizacjami.
+              </td>
             </tr>
             <tr>
               <th scope="row">Docker</th>
@@ -206,17 +229,36 @@
         <ol class="architecture-flow" role="list">
           <li>
             <strong>Interfejs React</strong
-            ><span>Budżet, preferencje i plan dnia</span>
+            ><span
+              >Użytkownik podaje potrzeby, budżet i ograniczenia czasowe.</span
+            >
           </li>
           <li>
-            <strong>API ASP.NET Core</strong
-            ><span>Dane cenowe i przestrzenne z PostgreSQL i PostGIS</span>
+            <strong>Backend ASP.NET Core</strong
+            ><span
+              >Zbiera ceny, dostępność i czasy przejazdu. Przekazuje zadanie do
+              silnika przez wewnętrzne REST API.</span
+            >
           </li>
           <li>
-            <strong>Silnik Python</strong
-            ><span>Porównanie wariantów i wyliczenie kosztu</span>
+            <strong>Silnik Python i FastAPI</strong
+            ><span
+              >OR-Tools porównuje warianty i zwraca rozwiązanie oraz status
+              obliczeń.</span
+            >
+          </li>
+          <li>
+            <strong>Backend i interfejs</strong
+            ><span
+              >Backend sprawdza ograniczenia i aktualność danych. Interfejs
+              pokazuje plan.</span
+            >
           </li>
         </ol>
+        <p class="architecture-note">
+          Plan MVP zakłada synchroniczne wywołanie silnika przez REST i JSON z
+          limitem czasu. Backend odpowiada za trwały stan i rezerwacje.
+        </p>
       </section>
     </main>
     <footer>
