@@ -32,11 +32,11 @@
         "A C++ server maintains the simulated portfolio while a Vite interface displays prices, charts and trading history. Binance provides public market data; simulated orders stay local."
       ],
       roles: ["Matching engine and simulated trading server.", "Builds and serves the browser interface.", "Supplies public market prices and order-book snapshots."],
-      steps: ["Binance Spot|Public market data", "C++ server|Order book and virtual trading", "REST API|Portfolio and order state", "Vite interface|Charts and trading controls"]
+      steps: ["Web interface|Orders and portfolio overview", "Simulator API|Handles virtual orders", "Binance market data|Simulates execution using market depth", "Results|Trades and portfolio state"]
     },
     "lol-player-viewer": {
       title: "LoL Player Viewer",
-      summary: "A desktop application for exploring League of Legends player statistics through Riot Games API.",
+      summary: "A desktop application for exploring League of Legends player statistics using the Riot Games API.",
       description: [
         "Search by Riot ID to view rank, match history, champion statistics and performance charts. The application supports player comparisons, favourites and active-game information.",
         "A Python backend retrieves Riot data while an HTML, CSS and JavaScript interface runs inside a Windows WebView. A Riot API key is required."
@@ -89,7 +89,7 @@
       summary: "Practise medical interviews with a virtual patient using a local language model.",
       description: [
         "Choose from 30 synthetic cases, interview a virtual patient by text or voice, order tests and enter a diagnosis to compare with the case record.",
-        "FastAPI manages conversations and SQLite cases. Bielik runs locally through Ollama, faster-whisper transcribes speech and Piper reads responses. Docker is supported."
+        "FastAPI manages conversations and retrieves cases from SQLite. Bielik runs locally through Ollama, faster-whisper transcribes speech and Piper reads responses aloud. The application also supports Docker."
       ],
       roles: ["Browser interface and interaction.", "Backend and conversation API.", "Stores synthetic cases and source scenarios.", "Runs the local patient language model.", "Transcribes questions and reads responses aloud.", "Packages the application for local deployment."],
       steps: ["Text or voice|Questions from the clinician", "FastAPI backend|Conversation and case data", "Local language model|Patient responses through Ollama", "Results|Tests and diagnosis compared with the case"]
@@ -102,7 +102,7 @@
         "A C# WPF interface works with a separate calculator that loads the schedule and performs date calculations."
       ],
       roles: ["Date calculations and application logic.", "Windows desktop interface.", "Stores the vaccination schedule."],
-      steps: ["Date of birth|Entered by the user", "JSON schedule|Vaccine timing rules", "C# calculator|Estimates vaccination dates", "WPF interface|Results, filters and reminders"]
+      steps: ["WPF form|Date of birth", "C# calculator|Reads the JSON schedule and calculates dates", "Results|Past and upcoming vaccination dates"]
     },
     "reactshopify": {
       title: "React Shopify",
@@ -143,16 +143,16 @@
       "Wróć do portfolio":"Back to portfolio", "Wróć na górę":"Back to top", "Zobacz projekty":"View projects",
       "Na początek":"Featured projects", "Szukaj projektu":"Search projects", "Technologia":"Technology",
       "Wszystkie technologie":"All technologies", "Wyczyść filtry":"Clear filters", "Wszystkie":"All",
-      "Kod na GitHubie":"View code on GitHub", "Zobacz wynik na GitHubie":"View GitHub result",
+      "Kod na GitHubie":"View code on GitHub", "Zobacz wynik na GitHubie":"View GitHub Actions run", "Repozytorium i plan rozwoju":"Repository and development plan",
       "O projekcie":"About the project", "Stos technologiczny":"Technology stack",
       "Technologie i ich rola":"Technologies and their roles", "Planowane technologie i ich rola":"Planned technologies and their roles",
       "Rola w projekcie":"Role in the project", "Schemat architektury":"Architecture",
       "Planowany przepływ danych":"Planned data flow", "Weryfikacja kodu":"Code verification",
-      "Gotowy do demonstracji":"Ready to demonstrate", "Regionalny model epidemiologiczny":"Regional Epidemiological Model", "Planowany stos technologiczny":"Planned technology stack", "Wybrane języki, biblioteki i narzędzia użyte w projektach.":"Selected languages, libraries and tools used in the projects.", "Prototyp":"Prototype", "Prace zakończone":"Complete", "Prace trwają":"In progress", "Planowanie":"Planning"
+      "Gotowy do demonstracji":"Ready for demonstration", "Regionalny model epidemiologiczny":"Regional Epidemiological Model", "Planowany stos technologiczny":"Planned technology stack", "Wybrane języki, biblioteki i narzędzia użyte w projektach.":"Selected languages, libraries and tools used in the projects.", "Prototyp":"Prototype", "Prace zakończone":"Complete", "Prace trwają":"In progress", "Planowanie":"Planning"
     });
     const mainTitle = document.querySelector(".hero-layout h1");
     if (mainTitle) mainTitle.innerHTML = "Project <span>portfolio</span>";
-    setText(".hero-intro", "I build web and desktop applications, combining APIs, data automation and machine learning in my projects.");
+    setText(".hero-intro", "I build web and desktop applications that combine API integrations, data automation and machine learning. For now, my projects are non-commercial.");
     const featured = document.querySelectorAll(".featured-grid small");
     const featuredText = [
       "A C++ matching engine and cryptocurrency trading simulator using Binance market data.",
@@ -208,7 +208,7 @@
       if (page === "reactshopify") { const legacyRoles = ["Reusable interface components for product cards, navigation and cart.", "Types for data and component properties.", "Development server and static production build."]; document.querySelectorAll(".tech-list dd").forEach((element, index) => { if (legacyRoles[index]) element.textContent = legacyRoles[index]; }); }
       if (note) { const notes = { "optizak": "The planned MVP uses an internal REST API. The backend manages persistent state and reservations.", "exchange-lab": "The diagram shows paper trading using Binance data. The project also includes a separate matching engine with its own order book.", "symulator-wywiadu": "YAML scenarios are imported into SQLite. On macOS, the containerised backend connects to Ollama running on the host." }; if (notes[page]) note.textContent = notes[page]; }
       const checks = document.querySelector(".project-checks p");
-      if (checks) checks.textContent = "The repository includes automated checks for the project.";
+      if (checks) { const checkDescriptions = { "dashpol": "A regression test checks that other indicators remain available when one data source fails.", "exchange-lab": "GitHub Actions builds the engine on Windows and runs order-book, event-replay and paper-trading tests.", "lol-player-viewer": "Tests cover combined match-history filters for game mode, result and champion, as well as result ordering.", "pdf-ocr-xlsx": "GitHub Actions runs 12 tests, including workbook export and table reconstruction.", "prognozowanie-grypy": "GitHub Actions runs 11 tests, including data chronology and running the program outside its project directory.", "symulator-wywiadu": "Tests use mock model responses to check conversation handling and the message shown when Ollama is unavailable.", "vaccindate": "GitHub Actions checks that the WPF application builds in Release configuration on Windows." }; if (checkDescriptions[page]) checks.textContent = checkDescriptions[page]; }
     }
   }
 
