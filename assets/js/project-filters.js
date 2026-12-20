@@ -58,8 +58,8 @@ function updateProjects() {
   }
   results.classList.toggle("empty", visibleCount === 0);
   results.textContent = visibleCount
-    ? `Projekty: ${visibleCount} z ${projects.length}`
-    : "Brak projektów pasujących do filtrów.";
+    ? window.portfolioLanguage === "en" ? `Projects: ${visibleCount} of ${projects.length}` : `Projekty: ${visibleCount} z ${projects.length}`
+    : (window.portfolioLanguage === "en" ? "No projects match your filters." : "Brak projektów pasujących do filtrów.");
 }
 
 queryInput.addEventListener("input", updateProjects);

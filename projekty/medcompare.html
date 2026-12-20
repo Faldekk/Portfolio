@@ -9,7 +9,7 @@
     />
     <title>MedCompare | Portfolio</title>
     <script src="../assets/js/theme.js"></script>
-    <link rel="stylesheet" href="../assets/css/style.css?v=21" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=22" />
     <link
       rel="icon"
       type="image/png"
@@ -75,13 +75,7 @@
             wybranymi substancjami. Zawiera również wyszukiwarkę kodów ICD-11,
             historię operacji i dziennik audytu.
           </p>
-          <p>
-            Asystent wspierany przez lokalną Ollamę wyszukuje fragmenty
-            Charakterystyk Produktów Leczniczych i generuje odpowiedź z
-            cytatami. Kod sprawdza, czy cytaty rzeczywiście pochodzą z
-            przekazanych, zatwierdzonych fragmentów. Zakres informacji zależy od
-            zawartości lokalnej bazy.
-          </p>
+          <p>Aplikacja korzysta z lokalnej bazy SQLite w trybie przenośnym lub z PostgreSQL. Wyniki zależą od danych dostępnych w bazie.</p>
         </section>
         <aside
           class="project-sidebar project-content"
@@ -113,15 +107,8 @@
                 >SQLite</a
               >
             </li>
-            <li>
-              <a
-                class="technology-link"
-                data-technology="Ollama"
-                href="../index.html?technology=Ollama#projekty"
-                >Ollama</a
-              >
-            </li>
-          </ul>
+
+          <li><a class="technology-link" data-technology="PostgreSQL" href="../index.html?technology=PostgreSQL#projekty">PostgreSQL</a></li></ul>
           <a class="button" href="https://github.com/Faldekk/MedCompare"
             >Kod na GitHubie</a
           >
@@ -154,43 +141,14 @@
               <th scope="row">SQLite</th>
               <td>Lokalna baza danych w trybie przenośnym.</td>
             </tr>
-            <tr>
-              <th scope="row">Ollama i RAG</th>
-              <td>
-                Wyszukiwanie fragmentów dokumentów oraz generowanie odpowiedzi z
-                odnośnikami do treści źródłowej.
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">MSTest</th>
-              <td>
-                Testy importu dokumentów, wyszukiwania oraz obsługi odpowiedzi
-                modelu.
-              </td>
-            </tr>
+            <tr><th scope="row">PostgreSQL</th><td>Baza danych używana podczas rozwoju aplikacji.</td></tr>
+
           </tbody>
         </table>
       </section>
       <section class="wrap project-architecture" aria-labelledby="architektura">
         <h2 id="architektura">Schemat architektury</h2>
-        <ol class="architecture-flow" role="list">
-          <li>
-            <strong>Pytanie w aplikacji WPF</strong
-            ><span>Moduł asystenta dokument&#243;w</span>
-          </li>
-          <li>
-            <strong>Wyszukiwanie w SQLite</strong
-            ><span>Fragmenty zatwierdzonych dokument&#243;w</span>
-          </li>
-          <li>
-            <strong>Lokalny model w Ollamie</strong
-            ><span>Odpowiedź z cytatami</span>
-          </li>
-          <li>
-            <strong>Walidacja cytat&#243;w</strong
-            ><span>Por&#243;wnanie z przekazanymi fragmentami</span>
-          </li>
-        </ol>
+        <ol class="architecture-flow" role="list"><li><strong>Interfejs WPF</strong><span>Wyszukiwanie i wybór substancji</span></li><li><strong>Logika aplikacji</strong><span>Obsługa zapytań i analizy interakcji</span></li><li><strong>Repozytoria danych</strong><span>Dostęp do SQLite lub PostgreSQL</span></li><li><strong>Wyniki</strong><span>Rejestr leków, kody ICD-11 i znane interakcje</span></li></ol>
       </section>
     </main>
     <footer>
@@ -198,5 +156,6 @@
         <a href="../index.html#projekty">Wróć do projektów</a>
       </div>
     </footer>
+      <script src="../assets/js/language.js"></script>
   </body>
 </html>

@@ -6,7 +6,7 @@ Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy proj
 
 ## Jak działa?
 
-Projekty można wyszukać po nazwie lub opisie. Kliknięcie technologii na stronie głównej albo na podstronie projektu pokazuje projekty, które jej używają. Wyszukiwarka i filtry działają w przeglądarce.
+Projekty można wyszukać po nazwie lub opisie. Kliknięcie technologii na stronie głównej albo na podstronie projektu pokazuje projekty, które jej używają. Wyszukiwarka i filtry działają w przeglądarce. Przełącznik PL/EN zmienia język strony, a wybrany język i motyw są zapamiętywane w przeglądarce.
 
 W zakładce [O mnie](https://faldekk.github.io/Portfolio/o-mnie.html) są linki do moich profili. W zakładce [Muzyka](https://faldekk.github.io/Portfolio/muzyka.html) można posłuchać mojej playlisty Localhost:music.
 

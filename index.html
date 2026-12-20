@@ -6,7 +6,7 @@
     <meta name="description" content="Portfolio" />
     <title>Portfolio programistyczne</title>
     <script src="assets/js/theme.js"></script>
-    <link rel="stylesheet" href="assets/css/style.css?v=21" />
+    <link rel="stylesheet" href="assets/css/style.css?v=22" />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/images/computer-icon.png" />
   </head>
   <body id="gora">
@@ -82,7 +82,7 @@
             ><strong>MedCompare</strong
             ><small
               >Aplikacja Windows z rejestrem leków, wyszukiwarką znanych
-              interakcji i asystentem cytującym dokumenty źródłowe.</small
+              interakcji substancji czynnych oraz kodów ICD-11.</small
             ></a
           >
           <a href="projekty/prognozowanie-grypy.html"
@@ -383,15 +383,8 @@
                       >SQLite</a
                     >
                   </li>
-                  <li>
-                    <a
-                      class="technology-link"
-                      data-technology="Ollama"
-                      href="index.html?technology=Ollama#projekty"
-                      >Ollama</a
-                    >
-                  </li>
-                </ul>
+
+                <li><a class="technology-link" data-technology="PostgreSQL" href="index.html?technology=PostgreSQL#projekty">PostgreSQL</a></li></ul>
               </div>
             </div>
           </article>
@@ -621,13 +614,12 @@
                   >
                 </h3>
                 <span
-                  class="project-status project-status--in-progress"
+                  class="project-status project-status--ready"
                   id="status-symulator-wywiadu"
-                  ><span aria-hidden="true">🚧</span> Prace trwają</span
+                  ><span aria-hidden="true">✅</span> Prace zakończone</span
                 >
                 <p>
-                  Symulator rozmowy z fikcyjnym pacjentem, z webowym interfejsem
-                  i lokalnym modelem językowym.
+                  Wywiady z wirtualnym pacjentem w 30 przypadkach, rozmowa tekstem lub głosem, badania i rozpoznanie.
                 </p>
               </div>
               <div class="project-stack">
@@ -996,6 +988,7 @@
     <footer>
       <div class="wrap"><a href="#gora">Wróć na górę</a></div>
     </footer>
-    <script src="assets/js/project-filters.js?v=2"></script>
+    <script src="assets/js/language.js"></script>
+    <script src="assets/js/project-filters.js?v=3"></script>
   </body>
 </html>
