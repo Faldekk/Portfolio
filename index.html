@@ -6,7 +6,7 @@
     <meta name="description" content="Portfolio" />
     <title>Portfolio programistyczne</title>
     <script src="assets/js/theme.js"></script>
-    <link rel="stylesheet" href="assets/css/style.css?v=22" />
+    <link rel="stylesheet" href="assets/css/style.css?v=27" />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/images/computer-icon.png" />
   </head>
   <body id="gora">
@@ -131,10 +131,26 @@
             </button>
           </div>
         </form>
-        <p class="results" role="status" hidden></p>
-        <div class="project-list">
-          <article>
+        <div class="project-toolbar">
+          <p class="results" role="status" hidden></p>
+          <div class="project-view" role="group" aria-label="Widok projektów" hidden>
+            <button type="button" data-project-view="carousel" aria-controls="project-carousel" aria-pressed="true">Karuzela</button>
+            <button type="button" data-project-view="stack" aria-controls="project-carousel" aria-pressed="false">Lista</button>
+          </div>
+          <div class="carousel-controls" role="group" aria-label="Nawigacja karuzeli" hidden>
+            <button type="button" class="carousel-prev" aria-label="Poprzedni projekt" aria-controls="project-carousel" disabled>
+              <span aria-hidden="true">←</span>
+            </button>
+            <span class="carousel-position" aria-hidden="true"></span>
+            <button type="button" class="carousel-next" aria-label="Następny projekt" aria-controls="project-carousel" disabled>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+        <div class="project-list" id="project-carousel" role="region" aria-label="Karuzela projektów" tabindex="0">
+          <article data-project="ai-chatbot">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -177,8 +193,9 @@
             </div>
           </article>
 
-          <article>
+          <article data-project="dashpol">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -230,8 +247,9 @@
             </div>
           </article>
 
-          <article id="exchange-lab">
+          <article data-project="exchange-lab" id="exchange-lab">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -283,8 +301,9 @@
             </div>
           </article>
 
-          <article>
+          <article data-project="lol-player-viewer">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -336,8 +355,9 @@
             </div>
           </article>
 
-          <article>
+          <article data-project="medcompare">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -389,8 +409,9 @@
             </div>
           </article>
 
-          <article id="optizak">
+          <article data-project="optizak" id="optizak">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -496,8 +517,9 @@
               </div>
             </div>
           </article>
-          <article>
+          <article data-project="pdf-ocr-xlsx">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -557,8 +579,9 @@
             </div>
           </article>
 
-          <article>
+          <article data-project="prognozowanie-grypy">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -602,8 +625,9 @@
             </div>
           </article>
 
-          <article id="symulator-wywiadu">
+          <article data-project="symulator-wywiadu" id="symulator-wywiadu">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -693,8 +717,9 @@
             </div>
           </article>
 
-          <article>
+          <article data-project="vaccindate">
             <div class="project-row">
+              <div class="project-illustration" aria-hidden="true"></div>
               <div class="project-copy">
                 <h3>
                   <a
@@ -989,6 +1014,6 @@
       <div class="wrap"><a href="#gora">Wróć na górę</a></div>
     </footer>
     <script src="assets/js/language.js?v=2"></script>
-    <script src="assets/js/project-filters.js?v=3"></script>
+    <script src="assets/js/project-filters.js?v=6"></script>
   </body>
 </html>
