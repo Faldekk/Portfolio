@@ -1,19 +1,40 @@
-# Portfolio website
+# Portfolio
 
-Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, status i własną podstronę. Na podstronach opisuję, jak działa projekt, do czego służą użyte technologie i którędy przepływają dane. Tam, gdzie są dostępne, dodałem linki do kodu i wyników testów.
+Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy projekt ma krótki opis, status, własną ilustrację i podstronę, na której opisuję jego działanie, architekturę i wykorzystane technologie. Dodałem też linki do repozytoriów i testów tam, gdzie są dostępne.
 
 **[Zobacz moje portfolio na GitHub Pages](https://faldekk.github.io/Portfolio/)**
 
-## Jak działa?
+## Wygląd i funkcjonalność
 
-Projekty można wyszukać po nazwie lub opisie. Kliknięcie technologii na stronie głównej albo na podstronie projektu pokazuje projekty, które jej używają. Wyszukiwarka i filtry działają w przeglądarce. Przełącznik PL/EN zmienia język strony, a wybrany język i motyw są zapamiętywane w przeglądarce.
+Strona ma minimalistyczny design z subtelnymi akcentami w kolorze bordo i czarno-białymi ilustracjami inspirowanymi tatuażami. Każdy projekt ma swój motyw graficzny w tle karty.
 
-W zakładce [O mnie](https://faldekk.github.io/Portfolio/o-mnie.html) są linki do moich profili. W zakładce [Muzyka](https://faldekk.github.io/Portfolio/muzyka.html) można posłuchać mojej playlisty Localhost:music.
+- **Karuzela** — responsywny widok projektów z nawigacją strzałkami, klawiaturą i gestami.
+- **Lista** — pionowy układ projektów z opisami i technologiami.
+- **Filtrowanie** — wyszukiwanie po nazwie lub opisie oraz filtrowanie przez kliknięcie technologii na stronie głównej lub podstronie projektu.
+- **Motyw jasny i ciemny** — dopasowana kolorystyka i ilustracje w obu motywach.
+- **PL/EN** — pełne wersje językowe strony.
 
-## Jak uruchomić lokalnie?
+Wybrany układ, język i motyw są zapamiętywane w przeglądarce. Strona dopasowuje się do szerokości ekranu.
 
-Otwórz `index.html` w przeglądarce. Strona jest napisana w HTML, CSS i JavaScripcie i nie wymaga instalacji pakietów. Podstrony projektów są w katalogu `projekty/`. Grafiki są w `assets/images/`, style w `assets/css/`, a skrypty motywu oraz filtrowania w `assets/js/`.
+## Pozostałe zakładki
+
+- [O mnie](https://faldekk.github.io/Portfolio/o-mnie.html) — informacje o mnie, doświadczeniu i linki do moich profili.
+- [Muzyka](https://faldekk.github.io/Portfolio/muzyka.html) — Localhost:music, moja playlista do programowania w Spotify.
+
+## Uruchomienie lokalne
+
+Strona jest napisana w HTML, CSS i JavaScripcie. Wystarczy otworzyć `index.html` w przeglądarce, bez instalowania pakietów lub budowania aplikacji.
+
+```text
+index.html       # strona główna
+projekty/        # podstrony projektów
+o-mnie.html      # informacje o mnie
+muzyka.html      # playlista Spotify
+assets/css/      # wspólne style i responsywny układ
+assets/js/       # motyw, tłumaczenia, karuzela i filtrowanie
+assets/images/   # ilustracje i pozostałe grafiki
+```
 
 ## Publikacja
 
-GitHub Pages publikuje pliki z katalogu głównego gałęzi `main`.
+GitHub Pages publikuje stronę statyczną z katalogu głównego gałęzi `main`.
