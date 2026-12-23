@@ -6,20 +6,15 @@ Zrobiłem tę stronę, żeby zebrać moje projekty w jednym miejscu. Każdy proj
 
 ## Wygląd i funkcjonalność
 
-Strona ma minimalistyczny design z subtelnymi akcentami w kolorze bordo i czarno-białymi ilustracjami inspirowanymi tatuażami. Każdy projekt ma swój motyw graficzny w tle karty.
+Strona ma minimalistyczny, monochromatyczny design w stylu galerii. Podstrony projektów mają indywidualne motywy inspirowane japońskim drzeworytem i malarstwem tuszem. Subtelne animacje pojawiają się przy przewijaniu i zmianie układu.
 
 - **Karuzela** — responsywny widok projektów z nawigacją strzałkami, klawiaturą i gestami.
 - **Lista** — pionowy układ projektów z opisami i technologiami.
 - **Filtrowanie** — wyszukiwanie po nazwie lub opisie oraz filtrowanie przez kliknięcie technologii na stronie głównej lub podstronie projektu.
-- **Motyw jasny i ciemny** — dopasowana kolorystyka i ilustracje w obu motywach.
+- **Motyw jasny i ciemny** — monochromatyczna kolorystyka, dopasowana do każdego wariantu.
 - **PL/EN** — pełne wersje językowe strony.
 
 Wybrany układ, język i motyw są zapamiętywane w przeglądarce. Strona dopasowuje się do szerokości ekranu.
-
-## Pozostałe zakładki
-
-- [O mnie](https://faldekk.github.io/Portfolio/o-mnie.html) — informacje o mnie, doświadczeniu i linki do moich profili.
-- [Muzyka](https://faldekk.github.io/Portfolio/muzyka.html) — Localhost:music, moja playlista do programowania w Spotify.
 
 ## Uruchomienie lokalne
 
@@ -28,10 +23,8 @@ Strona jest napisana w HTML, CSS i JavaScripcie. Wystarczy otworzyć `index.html
 ```text
 index.html       # strona główna
 projekty/        # podstrony projektów
-o-mnie.html      # informacje o mnie
-muzyka.html      # playlista Spotify
 assets/css/      # wspólne style i responsywny układ
-assets/js/       # motyw, tłumaczenia, karuzela i filtrowanie
+assets/js/       # motyw, tłumaczenia, animacje i filtrowanie
 assets/images/   # ilustracje i pozostałe grafiki
 ```
 

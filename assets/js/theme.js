@@ -1,12 +1,26 @@
 (() => {
   const storageKey = "portfolio-theme";
   const root = document.documentElement;
-  let theme = "light";
+  let theme = "dark";
+  const url = new URL(location.href);
+  const requested = url.searchParams.get("theme");
 
   try {
-    if (localStorage.getItem(storageKey) === "dark") theme = "dark";
+    const stored = localStorage.getItem(storageKey);
+    if (stored === "light" || stored === "dark") theme = stored;
   } catch {
     // The switches still work when browser storage is unavailable.
+  }
+
+  if (requested === "light" || requested === "dark") {
+    theme = requested;
+    try {
+      localStorage.setItem(storageKey, theme);
+      url.searchParams.delete("theme");
+      history.replaceState(null, "", url.pathname + url.search + url.hash);
+    } catch {
+      // The requested appearance is still applied for this page.
+    }
   }
 
   root.dataset.theme = theme;

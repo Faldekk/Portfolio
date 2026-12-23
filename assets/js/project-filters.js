@@ -222,6 +222,7 @@ carousel.addEventListener("click", (event) => {
 }, true);
 
 function setProjectView(view) {
+  const changed = projectView !== view;
   projectView = view;
   const isStack = view === "stack";
   carousel.classList.toggle("is-stack", isStack);
@@ -236,6 +237,10 @@ function setProjectView(view) {
 
   carousel.scrollLeft = 0;
   updateCarouselLayout();
+
+  if (changed && carousel.animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    carousel.animate([{ opacity: 0.55 }, { opacity: 1 }], { duration: 270, easing: "ease-out" });
+  }
 
   try {
     localStorage.setItem("portfolio-project-view", view);

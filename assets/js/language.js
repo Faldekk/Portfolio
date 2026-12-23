@@ -148,8 +148,6 @@
   function applyEnglish() {
     document.documentElement.lang = "en";
     if (location.pathname.endsWith("index.html") || location.pathname.endsWith("/")) document.title = "Project Portfolio";
-    if (location.pathname.endsWith("o-mnie.html")) document.title = "About | Portfolio";
-    if (location.pathname.endsWith("muzyka.html")) document.title = "Music | Portfolio";
     document.querySelectorAll('[aria-label="Szybkie filtry technologii"]').forEach(el => el.setAttribute("aria-label", "Quick technology filters"));
     document.querySelectorAll('[aria-label="Kontakt"]').forEach(el => el.setAttribute("aria-label", "Contact"));
     document.querySelectorAll('[aria-label="Nawigacja główna"]').forEach(el => el.setAttribute("aria-label", "Main navigation"));
@@ -157,8 +155,8 @@
     document.querySelectorAll('[aria-label="Jasny motyw"]').forEach(el => el.setAttribute("aria-label", "Light theme"));
     document.querySelectorAll('[aria-label="Ciemny motyw"]').forEach(el => el.setAttribute("aria-label", "Dark theme"));
     replaceTextNodes({
-      "O mnie":"About", "Projekty":"Projects", "Technologie":"Technologies", "Kontakt":"Contact",
-      "Muzyka":"Music", "Wszystkie projekty":"All projects", "Wróć do projektów":"Back to projects",
+      "Projekty":"Projects", "Technologie":"Technologies", "Kontakt":"Contact",
+      "Wszystkie projekty":"All projects", "Wróć do projektów":"Back to projects",
       "Wróć do portfolio":"Back to portfolio", "Wróć na górę":"Back to top", "Zobacz projekty":"View projects",
       "Na początek":"Featured projects", "Szukaj projektu":"Search projects", "Technologia":"Technology",
       "Wszystkie technologie":"All technologies", "Wyczyść filtry":"Clear filters", "Wszystkie":"All",
@@ -190,26 +188,6 @@
       setText(".project-copy p", item.summary, card);
     });
     setText(".portfolio-extras p", "Find my code and professional profiles.");
-    setText(".music-label", "Music for coding");
-    const spotifyFrame = document.querySelector(".music-player iframe");
-    if (spotifyFrame) spotifyFrame.title = "Localhost:music — Spotify playlist";
-    setText(".music-copy p:not(.music-label)", "Music is an important part of programming for me. It helps me focus, lifts my mood and keeps me creative.");
-    const spotify = document.querySelector(".music-copy .button");
-    if (spotify) spotify.textContent = "Open in Spotify";
-    setText(".profile-copy h1", "Yes, that's me");
-    setText(".profile-copy > p", "I study economics at the University of Warsaw and teach programming. My projects bring together software, data analysis, medicine and finance.");
-    setText(".profile-projects", "View my projects");
-    const about = document.querySelectorAll(".about-grid .about-card");
-    const aboutData = [
-      ["Student Research Group", [["Group", "Student research group at the Department of Infectious Diseases, Tropical Diseases and Hepatology, Medical University of Warsaw."], ["Involvement", "Member since 2026. I contribute to interdisciplinary work and am writing a paper with colleagues."]]],
-      ["Experience", [["Since July 2026", "Programming instructor at Giganci Programowania. I teach children and teenagers, help them build projects, diagnose errors and learn good programming practices in C# and Python."], ["July–November 2025", "Call centre consultant at Databroker. I assisted customers in English by phone and email, prepared training materials, onboarded colleagues, reviewed CCTV and handled complaints."]]],
-      ["Interests", [["Technology", "Programming, data analysis and applications of computing in medicine."], ["Economics", "Financial markets and applied mathematics."], ["Away from the computer", "Swimming and bodybuilding."]]]
-    ];
-    about.forEach((section, index) => {
-      const entry = aboutData[index]; if (!entry) return;
-      const heading = section.querySelector("h2"); if (heading) { const icon = heading.querySelector(".about-icon"); heading.textContent = ""; if (icon) heading.append(icon, " "); heading.append(entry[0]); }
-      section.querySelectorAll("tr").forEach((row, i) => { if (!entry[1][i]) return; setText("th", entry[1][i][0], row); setText("td", entry[1][i][1], row); });
-    });
     const page = location.pathname.split("/").pop().replace(".html", "");
     const item = data[page];
     if (item) {
