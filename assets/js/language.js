@@ -151,6 +151,8 @@
     document.querySelectorAll('[aria-label="Szybkie filtry technologii"]').forEach(el => el.setAttribute("aria-label", "Quick technology filters"));
     document.querySelectorAll('[aria-label="Kontakt"]').forEach(el => el.setAttribute("aria-label", "Contact"));
     document.querySelectorAll('[aria-label="Nawigacja główna"]').forEach(el => el.setAttribute("aria-label", "Main navigation"));
+    document.querySelectorAll('[aria-label="Strona główna"]').forEach(el => el.setAttribute("aria-label", "Home"));
+    document.querySelectorAll('[aria-label="Odkryj niespodziankę"]').forEach(el => el.setAttribute("aria-label", "Discover a surprise"));
     document.querySelectorAll('[aria-label="Motyw kolorystyczny"]').forEach(el => el.setAttribute("aria-label", "Colour theme"));
     document.querySelectorAll('[aria-label="Jasny motyw"]').forEach(el => el.setAttribute("aria-label", "Light theme"));
     document.querySelectorAll('[aria-label="Ciemny motyw"]').forEach(el => el.setAttribute("aria-label", "Dark theme"));
