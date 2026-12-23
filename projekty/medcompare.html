@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="MedCompare to aplikacja Windows do wyszukiwania informacji o lekach, znanych interakcji i kodów ICD-11."
+      content="ClinicDaddy (MedCompare) — Aplikacja Windows z rejestrem leków, ICD-11, analizą znanych interakcji i lokalnym asystentem wykorzystującym dokumenty ChPL."
     />
-    <title>MedCompare | Portfolio</title>
+    <title>ClinicDaddy (MedCompare) | Portfolio</title>
     <script src="../assets/js/theme.js"></script>
     <link rel="stylesheet" href="../assets/css/style.css?v=27" />
     <link
@@ -58,10 +58,10 @@
     <main>
       <section class="hero project-hero">
         <div class="wrap">
-          <h1>MedCompare</h1>
+          <h1>ClinicDaddy (MedCompare)</h1>
           <p>
-            Aplikacja Windows do wyszukiwania informacji o lekach, znanych
-            interakcji i kodów ICD-11.
+            Aplikacja Windows z rejestrem leków, ICD-11, analizą znanych
+            interakcji i lokalnym asystentem wykorzystującym dokumenty ChPL.
           </p>
         </div>
       </section>
@@ -69,13 +69,37 @@
         <section class="project-description" aria-labelledby="opis">
           <h2 id="opis">O projekcie</h2>
           <p>
-            MedCompare to projekt edukacyjny. Umożliwia wyszukiwanie produktów z
-            polskiego rejestru leków, przeglądanie substancji czynnych i
-            sprawdzanie, czy w zapisanej bazie znajduje się interakcja między
-            wybranymi substancjami. Zawiera również wyszukiwarkę kodów ICD-11,
-            historię operacji i dziennik audytu.
+            ClinicDaddy, wcześniej MedCompare, to rozwijana aplikacja
+            desktopowa dla Windows. Łączy wyszukiwanie w polskim rejestrze
+            leków i ICD-11, przeglądanie substancji czynnych, sprawdzanie
+            znanych interakcji, historię analiz i audyt. Aplikacja umożliwia
+            także diagnostykę oraz tworzenie kopii zapasowych i przywracanie
+            lokalnej bazy SQLite.
           </p>
-          <p>Aplikacja korzysta z lokalnej bazy SQLite w trybie przenośnym lub z PostgreSQL. Wyniki zależą od danych dostępnych w bazie.</p>
+          <p>
+            Moduł ChPL Navigator pobiera dokumenty PDF Charakterystyk
+            Produktów Leczniczych, wydobywa tekst, dzieli go na sekcje i
+            fragmenty, umożliwia eksport oraz import do lokalnej bazy
+            wiedzy. Ostatni opisany lokalny korpus obejmuje 6 255 dokumentów
+            ChPL, 282 678 fragmentów i 195 816 unikalnych wektorów.
+          </p>
+          <p>
+            Evidence Assistant wykorzystuje RAG. Łączy wyszukiwanie
+            pełnotekstowe FTS5 z podobieństwem wektorowym i fuzją rankingów
+            RRF. Ollama obsługuje modele embeddinggemma i qwen3:8b. Dla
+            rozpoznanych par leków model wybiera identyfikatory dowodów, a
+            aplikacja odtwarza dosłowne cytaty i weryfikuje je względem
+            dopuszczonych źródeł.
+          </p>
+          <p>
+            Logika aplikacji i adaptery SQLite zostały wydzielone do
+            bibliotek współdzielonych przez WPF i backend ASP.NET Core.
+            Backend udostępnia odczyt rejestru oraz podpowiedzi leków z
+            osobnego snapshotu bazy. Docker Compose uruchamia lokalną Ollama
+            i opcjonalnie API. Projekt jest przygotowywany do MVP jako
+            lokalne narzędzie pomocnicze. Brak rekordu interakcji nie
+            potwierdza bezpieczeństwa połączenia.
+          </p>
         </section>
         <aside
           class="project-sidebar project-content"
@@ -94,6 +118,14 @@
             <li>
               <a
                 class="technology-link"
+                data-technology=".NET 10"
+                href="../index.html?technology=.NET%2010#projekty"
+                >.NET 10</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
                 data-technology="WPF"
                 href="../index.html?technology=WPF#projekty"
                 >WPF</a
@@ -107,11 +139,45 @@
                 >SQLite</a
               >
             </li>
-
-          <li><a class="technology-link" data-technology="PostgreSQL" href="../index.html?technology=PostgreSQL#projekty">PostgreSQL</a></li></ul>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="PdfPig"
+                href="../index.html?technology=PdfPig#projekty"
+                >PdfPig</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Ollama"
+                href="../index.html?technology=Ollama#projekty"
+                >Ollama</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="ASP.NET Core"
+                href="../index.html?technology=ASP.NET%20Core#projekty"
+                >ASP.NET Core</a
+              >
+            </li>
+            <li>
+              <a
+                class="technology-link"
+                data-technology="Docker"
+                href="../index.html?technology=Docker#projekty"
+                >Docker</a
+              >
+            </li>
+          </ul>
           <a class="button" href="https://github.com/Faldekk/MedCompare"
             >Kod na GitHubie</a
           >
+          <div class="project-checks">
+            <a href="https://github.com/Faldekk/MedCompare/blob/main/DrugCompare/Readme.md">Dokumentacja techniczna</a>
+          </div>
         </aside>
       </div>
       <section class="wrap project-tech" aria-labelledby="role-technologii">
@@ -125,30 +191,85 @@
           </thead>
           <tbody>
             <tr>
-              <th scope="row">C# i .NET 8</th>
+              <th scope="row">C# i .NET 10</th>
+              <td>Kod klienta Windows, usługi aplikacyjne, współdzielona logika i biblioteki backendu.</td>
+            </tr>
+            <tr>
+              <th scope="row">WPF, XAML i CommunityToolkit.Mvvm</th>
+              <td>Interfejs desktopowy i modele widoku oparte na MVVM, składane przez Dependency Injection.</td>
+            </tr>
+            <tr>
+              <th scope="row">SQLite i FTS5</th>
+              <td>Lokalny rejestr, ICD, interakcje, dokumenty ChPL, indeks pełnotekstowy i osobny cache wektorów.</td>
+            </tr>
+            <tr>
+              <th scope="row">PdfPig</th>
+              <td>Ekstrakcja tekstu z PDF przed podziałem dokumentów na sekcje i fragmenty.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ollama i RAG</th>
               <td>
-                Logika aplikacji, wyszukiwanie i usługi przetwarzania
-                dokumentów.
+                Embeddingi, hybrydowy ranking FTS5 i wektorów, wybór dowodów
+                oraz walidacja cytatów. Domyślne modele to embeddinggemma i
+                qwen3:8b.
               </td>
             </tr>
             <tr>
-              <th scope="row">WPF i XAML</th>
-              <td>
-                Interfejs desktopowy oraz widoki powiązane z modelami widoku.
-              </td>
+              <th scope="row">ASP.NET Core</th>
+              <td>Odczytowe HTTP API rejestru i podpowiedzi, pracujące na osobnym snapshocie SQLite.</td>
             </tr>
             <tr>
-              <th scope="row">SQLite</th>
-              <td>Lokalna baza danych w trybie przenośnym.</td>
+              <th scope="row">Docker Compose</th>
+              <td>Lokalne uruchamianie Ollama oraz opcjonalnego, konteneryzowanego API odczytowego.</td>
             </tr>
-            <tr><th scope="row">PostgreSQL</th><td>Baza danych używana podczas rozwoju aplikacji.</td></tr>
-
+            <tr>
+              <th scope="row">MSTest</th>
+              <td>Testy kontraktowe, repozytoriów, parserów, wyszukiwania i stanów interfejsu.</td>
+            </tr>
           </tbody>
         </table>
       </section>
       <section class="wrap project-architecture" aria-labelledby="architektura">
         <h2 id="architektura">Schemat architektury</h2>
-        <ol class="architecture-flow" role="list"><li><strong>Interfejs WPF</strong><span>Wyszukiwanie i wybór substancji</span></li><li><strong>Logika aplikacji</strong><span>Obsługa zapytań i analizy interakcji</span></li><li><strong>Repozytoria danych</strong><span>Dostęp do SQLite lub PostgreSQL</span></li><li><strong>Wyniki</strong><span>Rejestr leków, kody ICD-11 i znane interakcje</span></li></ol>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Interfejs WPF</strong>
+            <span>Widoki XAML oraz polecenia MVVM</span>
+          </li>
+          <li>
+            <strong>Usługi aplikacji</strong>
+            <span>Kontrakty, logika zapytań i polityka źródeł</span>
+          </li>
+          <li>
+            <strong>SQLite i wyszukiwanie</strong>
+            <span>ChPL, FTS5, embeddingi i fuzja rankingów</span>
+          </li>
+          <li>
+            <strong>Ollama i walidator</strong>
+            <span>Wybór dowodów, cytaty i prezentacja wyniku</span>
+          </li>
+        </ol>
+        <p class="architecture-note">
+          Dokumenty ChPL trafiają z PDF do lokalnej bazy wiedzy. Biblioteki
+          Core i Sqlite są współdzielone przez klienta WPF oraz backend HTTP.
+        </p>
+      </section>
+      <section class="wrap project-architecture" aria-labelledby="architektura-api">
+        <h2 id="architektura-api">Odczytowe API</h2>
+        <ol class="architecture-flow" role="list">
+          <li>
+            <strong>Aktywna baza SQLite</strong>
+            <span>Zarządzana przez klienta desktopowego</span>
+          </li>
+          <li>
+            <strong>Eksporter Snapshot</strong>
+            <span>Tworzy osobną, spójną kopię bazy</span>
+          </li>
+          <li>
+            <strong>ASP.NET Core w Dockerze</strong>
+            <span>Odczyt rejestru i podpowiedzi leków</span>
+          </li>
+        </ol>
       </section>
     </main>
     <footer>
@@ -156,6 +277,6 @@
         <a href="../index.html#projekty">Wróć do projektów</a>
       </div>
     </footer>
-      <script src="../assets/js/language.js?v=2"></script>
+      <script src="../assets/js/language.js?v=3"></script>
   </body>
 </html>

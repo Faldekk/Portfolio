@@ -45,14 +45,33 @@
       steps: ["Riot ID|Select a player and region", "Riot Games API|Account, match and live data", "Python backend|Processes the responses", "Desktop interface|Statistics, comparisons and charts"]
     },
     "medcompare": {
-      title: "MedCompare",
-      summary: "A Windows application for medication information, known interactions and ICD-11 codes.",
+      title: "ClinicDaddy (MedCompare)",
+      summary: "A Windows application for drug registry and ICD-11 lookup, known interaction checks, and a local evidence assistant using medicinal product documents.",
       description: [
-        "This educational prototype searches the Polish drug registry and checks whether known interactions between selected active substances exist in the local database. It also includes ICD-11 lookup, history and audit logs.",
-        "The WPF application supports portable SQLite and PostgreSQL development modes. Results reflect the available local data."
+        "ClinicDaddy, formerly MedCompare, is a Windows desktop application in development. It combines Polish medicinal product registry and ICD-11 lookup, active substance browsing, known interaction checks, analysis history and audit logs. It also provides database diagnostics and local SQLite backup and restore.",
+        "ChPL Navigator downloads Summary of Product Characteristics (SmPC) PDFs, extracts text, splits it into sections and chunks, and supports export and ingestion into a local knowledge base. The last documented local corpus comprises 6,255 documents, 282,678 chunks and 195,816 unique vectors.",
+        "Evidence Assistant uses retrieval-augmented generation (RAG), combining FTS5 full-text search, vector similarity and Reciprocal Rank Fusion. Ollama runs embeddinggemma and qwen3:8b. For resolved medication pairs, the model selects evidence IDs; the application reproduces literal quotations and validates them against permitted sources.",
+        "Application logic and SQLite adapters are extracted into libraries shared by WPF and an ASP.NET Core backend. The backend exposes read-only registry and medication suggestion endpoints against a separate database snapshot. Docker Compose runs local Ollama and optionally the API. The project is being prepared for an MVP as a local support tool. An absent interaction record does not establish safety."
       ],
-      roles: ["Application logic, search and data services.", "Desktop views and view models.", "Portable local database.", "Development database and queries."],
-      steps: ["WPF interface|Select substances or search records", "Application services|Process requests and interaction checks", "Data repositories|Access SQLite or PostgreSQL", "Results|Registry records, ICD-11 codes and known interactions"]
+      roles: [
+        "Windows client code, application services, shared logic and backend libraries.",
+        "Desktop interface and MVVM view models composed through dependency injection.",
+        "Local registry, ICD, interactions, SmPC documents, full-text index and separate vector cache.",
+        "Extracts text from PDFs before splitting documents into sections and chunks.",
+        "Embeddings, hybrid full-text and vector ranking, evidence selection and citation validation. Default models are embeddinggemma and qwen3:8b.",
+        "Read-only HTTP endpoints for registry search and medication suggestions over a separate SQLite snapshot.",
+        "Runs local Ollama and the optional containerised read-only API.",
+        "Contract, repository, parser, retrieval and view-state tests."
+      ],
+      steps: [
+        "WPF interface|XAML views and MVVM commands",
+        "Application services|Contracts, query logic and source policy",
+        "SQLite and retrieval|SmPCs, FTS5, embeddings and rank fusion",
+        "Ollama and validator|Evidence selection, quotations and results",
+        "Active SQLite database|Managed by the desktop client",
+        "Snapshot exporter|Creates a separate, consistent database copy",
+        "ASP.NET Core in Docker|Read-only registry and medication suggestions"
+      ]
     },
     "optizak": {
       title: "OptiŻak",
@@ -144,7 +163,7 @@
       "Na początek":"Featured projects", "Szukaj projektu":"Search projects", "Technologia":"Technology",
       "Wszystkie technologie":"All technologies", "Wyczyść filtry":"Clear filters", "Wszystkie":"All",
       "Kod na GitHubie":"View code on GitHub", "Zobacz wynik na GitHubie":"View GitHub Actions run", "Repozytorium i plan rozwoju":"Repository and development plan",
-      "O projekcie":"About the project", "Stos technologiczny":"Technology stack",
+      "O projekcie":"About the project", "Odczytowe API":"Read-only API", "Dokumentacja techniczna":"Technical documentation", "Stos technologiczny":"Technology stack",
       "Technologie i ich rola":"Technologies and their roles", "Planowane technologie i ich rola":"Planned technologies and their roles",
       "Rola w projekcie":"Role in the project", "Schemat architektury":"Architecture",
       "Planowany przepływ danych":"Planned data flow", "Weryfikacja kodu":"Code verification",
@@ -156,7 +175,7 @@
     const featured = document.querySelectorAll(".featured-grid small");
     const featuredText = [
       "A C++ matching engine and cryptocurrency trading simulator using Binance market data.",
-      "A Windows application for drug information, known interactions and ICD-11 codes.",
+      "A Windows application combining drug registry lookup, interaction checks and hybrid evidence retrieval from medicinal product documents.",
       "Forecasts of influenza, COVID-19 and RSV across Poland's regions for up to eight weeks."
     ];
     featured.forEach((element, index) => { if (featuredText[index]) element.textContent = featuredText[index]; });
@@ -206,7 +225,7 @@
       steps.forEach((step, index) => { const parts = item.steps[index]?.split("|"); if (!parts) { step.hidden = true; return; } setText("strong", parts[0], step); setText("span", parts[1], step); });
       const note = document.querySelector(".architecture-note");
       if (page === "reactshopify") { const legacyRoles = ["Reusable interface components for product cards, navigation and cart.", "Types for data and component properties.", "Development server and static production build."]; document.querySelectorAll(".tech-list dd").forEach((element, index) => { if (legacyRoles[index]) element.textContent = legacyRoles[index]; }); }
-      if (note) { const notes = { "optizak": "The planned MVP uses an internal REST API. The backend manages persistent state and reservations.", "exchange-lab": "The diagram shows paper trading using Binance data. The project also includes a separate matching engine with its own order book.", "symulator-wywiadu": "YAML scenarios are imported into SQLite. On macOS, the containerised backend connects to Ollama running on the host." }; if (notes[page]) note.textContent = notes[page]; }
+      if (note) { const notes = { "medcompare": "SmPC PDFs are imported into the local knowledge base. Core and SQLite libraries are shared by the WPF client and HTTP backend.", "optizak": "The planned MVP uses an internal REST API. The backend manages persistent state and reservations.", "exchange-lab": "The diagram shows paper trading using Binance data. The project also includes a separate matching engine with its own order book.", "symulator-wywiadu": "YAML scenarios are imported into SQLite. On macOS, the containerised backend connects to Ollama running on the host." }; if (notes[page]) note.textContent = notes[page]; }
       const checks = document.querySelector(".project-checks p");
       if (checks) { const checkDescriptions = { "dashpol": "A regression test checks that other indicators remain available when one data source fails.", "exchange-lab": "GitHub Actions builds the engine on Windows and runs order-book, event-replay and paper-trading tests.", "lol-player-viewer": "Tests cover combined match-history filters for game mode, result and champion, as well as result ordering.", "pdf-ocr-xlsx": "GitHub Actions runs 12 tests, including workbook export and table reconstruction.", "prognozowanie-grypy": "GitHub Actions runs 11 tests, including data chronology and running the program outside its project directory.", "symulator-wywiadu": "Tests use mock model responses to check conversation handling and the message shown when Ollama is unavailable.", "vaccindate": "GitHub Actions checks that the WPF application builds in Release configuration on Windows." }; if (checkDescriptions[page]) checks.textContent = checkDescriptions[page]; }
     }
