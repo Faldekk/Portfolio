@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="ClinicDaddy (MedCompare) — Aplikacja Windows z rejestrem leków, ICD-11, analizą znanych interakcji i lokalnym asystentem wykorzystującym dokumenty ChPL."
+      content="MedCompare — Aplikacja Windows do wyszukiwania leków i kodów ICD-11, sprawdzania znanych interakcji oraz przeglądania cytatów z dokumentacji leków."
     />
-    <title>ClinicDaddy (MedCompare) | Portfolio</title>
+    <title>MedCompare | Portfolio</title>
     <script src="../assets/js/theme.js?v=2"></script>
     <link rel="stylesheet" href="../assets/css/style.css?v=31" />
     <link
@@ -57,10 +57,9 @@
     <main>
       <section class="hero project-hero">
         <div class="wrap">
-          <h1>ClinicDaddy (MedCompare)</h1>
+          <h1>MedCompare</h1>
           <p>
-            Aplikacja Windows z rejestrem leków, ICD-11, analizą znanych
-            interakcji i lokalnym asystentem wykorzystującym dokumenty ChPL.
+            Aplikacja Windows do wyszukiwania leków i kodów ICD-11, sprawdzania znanych interakcji oraz przeglądania cytatów z dokumentacji leków.
           </p>
         </div>
       </section>
@@ -68,36 +67,30 @@
         <section class="project-description" aria-labelledby="opis">
           <h2 id="opis">O projekcie</h2>
           <p>
-            ClinicDaddy, wcześniej MedCompare, to rozwijana aplikacja
-            desktopowa dla Windows. Łączy wyszukiwanie w polskim rejestrze
-            leków i ICD-11, przeglądanie substancji czynnych, sprawdzanie
-            znanych interakcji, historię analiz i audyt. Aplikacja umożliwia
-            także diagnostykę oraz tworzenie kopii zapasowych i przywracanie
-            lokalnej bazy SQLite.
+            MedCompare to edukacyjny prototyp aplikacji dla Windows. W polskim
+            rejestrze leków można wyszukać preparat, sprawdzić jego skład i
+            otworzyć dokumentację. Aplikacja zawiera też wyszukiwarkę kodów
+            ICD-11.
           </p>
           <p>
-            Moduł ChPL Navigator pobiera dokumenty PDF Charakterystyk
-            Produktów Leczniczych, wydobywa tekst, dzieli go na sekcje i
-            fragmenty, umożliwia eksport oraz import do lokalnej bazy
-            wiedzy. Ostatni opisany lokalny korpus obejmuje 6 255 dokumentów
-            ChPL, 282 678 fragmentów i 195 816 unikalnych wektorów.
+            Po potwierdzeniu składu użytkownik może przenieść substancje
+            czynne do modułu sprawdzania interakcji. Jeśli aplikacja nie
+            rozpozna któregoś składnika, blokuje przeniesienie. Wyniki z bazy
+            DDInter są prezentowane osobno od odpowiedzi modelu. Brak wpisu
+            nie potwierdza bezpieczeństwa połączenia.
           </p>
           <p>
-            Evidence Assistant wykorzystuje RAG. Łączy wyszukiwanie
-            pełnotekstowe FTS5 z podobieństwem wektorowym i fuzją rankingów
-            RRF. Ollama obsługuje modele embeddinggemma i qwen3:8b. Dla
-            rozpoznanych par leków model wybiera identyfikatory dowodów, a
-            aplikacja odtwarza dosłowne cytaty i weryfikuje je względem
-            dopuszczonych źródeł.
+            ChPL Navigator dzieli Charakterystyki Produktów Leczniczych na
+            sekcje i fragmenty. Evidence Assistant łączy wyszukiwanie
+            pełnotekstowe FTS5 z porównywaniem wektorów. Opcjonalny model w
+            Ollama wybiera maksymalnie dwa fragmenty. Aplikacja pokazuje pełne
+            cytaty, sekcję dokumentu i status weryfikacji źródła.
           </p>
           <p>
-            Logika aplikacji i adaptery SQLite zostały wydzielone do
-            bibliotek współdzielonych przez WPF i backend ASP.NET Core.
-            Backend udostępnia odczyt rejestru oraz podpowiedzi leków z
-            osobnego snapshotu bazy. Docker Compose uruchamia lokalną Ollama
-            i opcjonalnie API. Projekt jest przygotowywany do MVP jako
-            lokalne narzędzie pomocnicze. Brak rekordu interakcji nie
-            potwierdza bezpieczeństwa połączenia.
+            Klient WPF zapisuje historię i dziennik audytu w lokalnej bazie
+            SQLite oraz obsługuje kopie zapasowe. Osobne API w ASP.NET Core
+            udostępnia wyszukiwanie w rejestrze i podpowiedzi nazw leków na
+            kopii bazy tylko do odczytu.
           </p>
         </section>
         <aside
@@ -175,7 +168,7 @@
             >Kod na GitHubie</a
           >
           <div class="project-checks">
-            <a href="https://github.com/Faldekk/MedCompare/blob/main/DrugCompare/Readme.md">Dokumentacja techniczna</a>
+            <a href="https://github.com/Faldekk/MedCompare/blob/main/README.md">Dokumentacja techniczna</a>
           </div>
         </aside>
       </div>
@@ -276,7 +269,7 @@
         <a href="../index.html#projekty">Wróć do projektów</a>
       </div>
     </footer>
-      <script src="../assets/js/language.js?v=5"></script>
+      <script src="../assets/js/language.js?v=6"></script>
     <script src="../assets/js/motion.js"></script>
   </body>
 </html>

@@ -45,13 +45,13 @@
       steps: ["Riot ID|Select a player and region", "Riot Games API|Account, match and live data", "Python backend|Processes the responses", "Desktop interface|Statistics, comparisons and charts"]
     },
     "medcompare": {
-      title: "ClinicDaddy (MedCompare)",
-      summary: "A Windows application for drug registry and ICD-11 lookup, known interaction checks, and a local evidence assistant using medicinal product documents.",
+      title: "MedCompare",
+      summary: "A Windows app for looking up medicines and ICD-11 codes, checking known interactions and reviewing excerpts from product documents.",
       description: [
-        "ClinicDaddy, formerly MedCompare, is a Windows desktop application in development. It combines Polish medicinal product registry and ICD-11 lookup, active substance browsing, known interaction checks, analysis history and audit logs. It also provides database diagnostics and local SQLite backup and restore.",
-        "ChPL Navigator downloads Summary of Product Characteristics (SmPC) PDFs, extracts text, splits it into sections and chunks, and supports export and ingestion into a local knowledge base. The last documented local corpus comprises 6,255 documents, 282,678 chunks and 195,816 unique vectors.",
-        "Evidence Assistant uses retrieval-augmented generation (RAG), combining FTS5 full-text search, vector similarity and Reciprocal Rank Fusion. Ollama runs embeddinggemma and qwen3:8b. For resolved medication pairs, the model selects evidence IDs; the application reproduces literal quotations and validates them against permitted sources.",
-        "Application logic and SQLite adapters are extracted into libraries shared by WPF and an ASP.NET Core backend. The backend exposes read-only registry and medication suggestion endpoints against a separate database snapshot. Docker Compose runs local Ollama and optionally the API. The project is being prepared for an MVP as a local support tool. An absent interaction record does not establish safety."
+        "MedCompare is an educational Windows prototype. Users can search the Polish drug registry, check a product's ingredients and open its documentation. The app also supports ICD-11 code lookup.",
+        "After confirming the ingredients, users can transfer the active substances to the interaction checker. Unresolved ingredients block the transfer. DDInter results appear separately from model output. A missing record does not establish safety.",
+        "ChPL Navigator splits Summaries of Product Characteristics into sections and passages. Evidence Assistant combines FTS5 full-text search with vector similarity. An optional Ollama model selects up to two passages. The app displays each passage verbatim alongside its section and review status.",
+        "The WPF client stores history and audit logs in SQLite and handles backups. A separate ASP.NET Core API provides registry searches and medication suggestions from a read-only database snapshot."
       ],
       roles: [
         "Windows client code, application services, shared logic and backend libraries.",
@@ -175,7 +175,7 @@
     const featured = document.querySelectorAll(".featured-grid small");
     const featuredText = [
       "A C++ matching engine and cryptocurrency trading simulator using Binance market data.",
-      "A Windows application combining drug registry lookup, interaction checks and hybrid evidence retrieval from medicinal product documents.",
+      "A Windows app for looking up medicines and ICD-11 codes, checking known interactions and reviewing excerpts from product documents.",
       "Forecasts of influenza, COVID-19 and RSV across Poland's regions for up to eight weeks."
     ];
     featured.forEach((element, index) => { if (featuredText[index]) element.textContent = featuredText[index]; });
